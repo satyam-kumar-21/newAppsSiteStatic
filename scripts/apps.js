@@ -1996,6 +1996,270 @@ const appCategories = [
         "icon": "/assets/images/apps/paypal/icon.png"
       },
       {
+        "title": "Venmo",
+        "ratings": 4,
+        "appurl": "/app/com.venmo",
+        "icon": "/assets/images/apps/venmo/icon.png"
+      },
+      {
+        "title": "Google Pay: Save and Pay",
+        "ratings": 4,
+        "appurl": "/app/com.google.android.apps.nbu.paisa.user",
+        "icon": "/assets/images/apps/google-pay/icon.png"
+      },
+      {
+        "title": "Google Wallet",
+        "ratings": 4.3,
+        "appurl": "/app/com.google.android.apps.walletnfcrel",
+        "icon": "/assets/images/apps/google-wallet/icon.png"
+      },
+      {
+        "title": "PhonePe UPI Payments, Loan App",
+        "ratings": 4.6,
+        "appurl": "/app/com.phonepe.app",
+        "icon": "/assets/images/apps/phonepe/icon.png"
+      },
+      {
+        "title": "Paytm: Secure UPI Payments",
+        "ratings": 4.8,
+        "appurl": "/app/net.one97.paytm",
+        "icon": "/assets/images/apps/paytm/icon.png"
+      },
+      {
+        "title": "Nu: Everyday mobile banking",
+        "ratings": 4.7,
+        "appurl": "/app/com.nu.production",
+        "icon": "/assets/images/apps/nu/icon.png"
+      },
+      {
+        "title": "Trust: Crypto & Bitcoin Wallet",
+        "ratings": 4.5,
+        "appurl": "/app/com.wallet.crypto.trustapp",
+        "icon": "/assets/images/apps/trust/icon.png"
+      },
+      {
+        "title": "Wave - Mobile Money",
+        "ratings": 4.4,
+        "appurl": "/app/com.wave.personal",
+        "icon": "/assets/images/apps/wave-mobile-money/icon.png"
+      },
+      {
+        "title": "Splitwise",
+        "ratings": 3.9,
+        "appurl": "/app/com.Splitwise.SplitwiseMobile",
+        "icon": "/assets/images/apps/splitwise/icon.png"
+      },
+      {
+        "title": "Bitget - Buy & Sell Crypto",
+        "ratings": 4.5,
+        "appurl": "/app/com.bitget.exchange",
+        "icon": "/assets/images/apps/bitget/icon.png"
+      },
+      {
+        "title": "Discover Mobile",
+        "ratings": 4.8,
+        "appurl": "/app/com.discoverfinancial.mobile",
+        "icon": "/assets/images/apps/discover-mobile/icon.png"
+      },
+      {
+        "title": "Experian®",
+        "ratings": 4.7,
+        "appurl": "/app/com.experian.android",
+        "icon": "/assets/images/apps/experian/icon.png"
+      },
+      {
+        "title": "GEICO Mobile - Car Insurance",
+        "ratings": 4.4,
+        "appurl": "/app/com.geico.mobile",
+        "icon": "/assets/images/apps/geico/icon.png"
+      },
+      {
+        "title": "Stash: Investing made easy",
+        "ratings": 3.7,
+        "appurl": "/app/com.stash.stashinvest",
+        "icon": "/assets/images/apps/stash/icon.png"
+      },
+      {
+        "title": "State Farm®",
+        "ratings": 4.6,
+        "appurl": "/app/com.statefarm.pocketagent",
+        "icon": "/assets/images/apps/statefarm/icon.png"
+      },
+      {
+        "title": "Taptap Send: Money Transfer",
+        "ratings": 4.6,
+        "appurl": "/app/com.taptapsend",
+        "icon": "/assets/images/apps/taptap-send/icon.png"
+      },
+      {
+        "title": "TradingView: Track All Markets",
+        "ratings": 4.5,
+        "appurl": "/app/com.tradingview.tradingviewapp",
+        "icon": "/assets/images/apps/tradingview/icon.png"
+      },
+      {
+        "title": "Wise: International Transfers",
+        "ratings": 4.2,
+        "appurl": "/app/com.transferwise.android",
+        "icon": "/assets/images/apps/wise-international/icon.png"
+      },
+      {
+        "title": "USAA Mobile",
+        "ratings": 4.7,
+        "appurl": "/app/com.usaa.mobile.android.usaa",
+        "icon": "/assets/images/apps/ussa-mobile/icon.png"
+      },
+      {
+        "title": "U.S. Bank Mobile Banking",
+        "ratings": 4.7,
+        "appurl": "/app/com.usbank.mobilebanking",
+        "icon": "/assets/images/apps/usbank-mobilebanking/icon.png"
+      },
+      {
+        "title": "Yahoo Finance: Stocks & News",
+        "ratings": 4.6,
+        "appurl": "/app/com.yahoo.mobile.client.android.finance",
+        "icon": "/assets/images/apps/yahoo-finance/icon.png"
+      },
+      {
+        "title": "OPay Business",
+        "ratings": 4.6,
+        "appurl": "/app/team.opay.pay.merchant.service",
+        "icon": "/assets/images/apps/opay-business/icon.png"
+      },
+      {
+        "title": "Green Dot - Mobile Banking",
+        "ratings": 3.4,
+        "appurl": "/app/com.cardinalcommerce.greendot",
+        "icon": "/assets/images/apps/green-dot/icon.png"
+      },
+      {
+        "title": "CNBC: Business & Stock News",
+        "ratings": 4.5,
+        "appurl": "/app/com.cnbc.client",
+        "icon": "/assets/images/apps/cnbc/icon.png"
+      },
+      {
+        "title": "Standard Bank / Stanbic Bank",
+        "ratings": 4.7,
+        "appurl": "/app/com.sbg.mobile.phone",
+        "icon": "/assets/images/apps/standard-bank/icon.png"
+      },
+      {
+        "title": "WorldRemit: Money Transfer App",
+        "ratings": 4.6,
+        "appurl": "/app/com.worldremit.android",
+        "icon": "/assets/images/apps/worldremit/icon.png"
+      },
+      {
+        "title": "Nedbank Money",
+        "ratings": 3.9,
+        "appurl": "/app/za.co.nedbank",
+        "icon": "/assets/images/apps/nedbank/icon.png"
+      },
+      {
+        "title": "Binance.US: Crypto Exchange",
+        "ratings": 3.4,
+        "appurl": "/app/com.binance.us",
+        "icon": "/assets/images/apps/binance-us/icon.png"
+      },
+      {
+        "title": "GO2bank: Mobile banking",
+        "ratings": 4.3,
+        "appurl": "/app/com.greendotcorp.go2bank",
+        "icon": "/assets/images/apps/go2bank/icon.png"
+      },
+      {
+        "title": "Liberty Mutual Mobile",
+        "ratings": 4.6,
+        "appurl": "/app/com.lmig.pm.internet.mobile.android.libertymutual",
+        "icon": "/assets/images/apps/libertymutual/icon.png"
+      },
+      {
+        "title": "Nexo: Crypto Wealth Platform",
+        "ratings": 4.3,
+        "appurl": "/app/com.nexowallet",
+        "icon": "/assets/images/apps/nexo/icon.png"
+      },
+      {
+        "title": "Empower®",
+        "ratings": 2.7,
+        "appurl": "/app/com.participantmobileapp",
+        "icon": "/assets/images/apps/empower/icon.png"
+      },
+      {
+        "title": "Perpay - Shop and Build Credit",
+        "ratings": 4.9,
+        "appurl": "/app/com.perpay.mobile",
+        "icon": "/assets/images/apps/perpay/icon.png"
+      },
+      {
+        "title": "Polymarket",
+        "ratings": 4.3,
+        "appurl": "/app/com.polymarket.android",
+        "icon": "/assets/images/apps/polymarket/icon.png"
+      },
+      {
+        "title": "Amazon Store Card",
+        "ratings": 4.5,
+        "appurl": "/app/com.syf.amazonstorecard",
+        "icon": "/assets/images/apps/amazon-store-card/icon.png"
+      },
+      {
+        "title": "Venom Blockchain Wallet",
+        "ratings": 4.3,
+        "appurl": "/app/com.venom.wallet",
+        "icon": "/assets/images/apps/venom-blockchain-wallet/icon.png"
+      },
+      {
+        "title": "Trump Accounts: Official App",
+        "ratings": 4.2,
+        "appurl": "/app/gov.trumpaccounts.goldeneagle",
+        "icon": "/assets/images/apps/trump-accounts/icon.png"
+      },
+      {
+        "title": "CEX.IO: Trade & Buy Crypto",
+        "ratings": 4.1,
+        "appurl": "/app/io.cex.app.prod",
+        "icon": "/assets/images/apps/cex-io/icon.png"
+      },
+      {
+        "title": "BingX: Buy Crypto & Stocks",
+        "ratings": 4.5,
+        "appurl": "/app/pro.bingbon.app",
+        "icon": "/assets/images/apps/bingx/icon.png"
+      },
+      {
+        "title": "VodaPay",
+        "ratings": 4.4,
+        "appurl": "/app/za.co.vodacom.vodapay",
+        "icon": "/assets/images/apps/vodapay/icon.png"
+      },
+      {
+        "title": "Crédito Agrícola",
+        "ratings": 3,
+        "appurl": "/app/ca.mobile.explorer",
+        "icon": "/assets/images/apps/credito-agricola/icon.png"
+      },
+      {
+        "title": "rapid! Pay",
+        "ratings": 4.3,
+        "appurl": "/app/com.rapid.rapidpay",
+        "icon": "/assets/images/apps/rapid-pay/icon.png"
+      },
+      {
+        "title": "Upgrade",
+        "ratings": 4.4,
+        "appurl": "/app/com.upgrademobile",
+        "icon": "/assets/images/apps/upgrade/icon.png"
+      },
+      {
+        "title": "Autopilot: Automated Investing",
+        "ratings": 4.4,
+        "appurl": "/app/finance.iris.autopilot",
+        "icon": "/assets/images/apps/autopilot/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
