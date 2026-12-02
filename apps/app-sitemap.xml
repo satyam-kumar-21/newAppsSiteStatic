@@ -6,6 +6,7 @@
   <url><loc>https://domain.com/apps/tools</loc></url>
   <url><loc>https://domain.com/apps/productivity</loc></url>
   <url><loc>https://domain.com/apps/finance</loc></url>
+  <url><loc>https://domain.com/apps/communication</loc></url>
   <url><loc>https://domain.com/app/com.ss.android.ugc.tiktok.pro</loc></url>
   <url><loc>https://domain.com/app/com.google.android.apps.youtube.kids</loc></url>
   <url><loc>https://domain.com/app/com.blink.drama.player</loc></url>
@@ -378,5 +379,19 @@
   <url><loc>https://domain.com/app/com.rapid.rapidpay</loc></url>
   <url><loc>https://domain.com/app/com.upgrademobile</loc></url>
   <url><loc>https://domain.com/app/finance.iris.autopilot</loc></url>
+  <url><loc>https://domain.com/app/com.branchapp.uberprocard</loc></url>
+  <url><loc>https://domain.com/app/com.changEd.administrator.changedapp_production</loc></url>
+  <url><loc>https://domain.com/app/com.sm.supermoney.app</loc></url>
+  <url><loc>https://domain.com/app/com.whatsapp</loc></url>
+  <url><loc>https://domain.com/app/com.facebook.orca</loc></url>
+  <url><loc>https://domain.com/app/org.telegram.messenger</loc></url>
+  <url><loc>https://domain.com/app/com.discord</loc></url>
+  <url><loc>https://domain.com/app/com.android.chrome</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.apps.messaging</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.gm</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.apps.tachyon</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.contacts</loc></url>
+  <url><loc>https://domain.com/app/com.UCMobile.intl</loc></url>
+  <url><loc>https://domain.com/app/com.imo.android.imoim</loc></url>
   <url><loc>https://domain.com/app/test</loc></url>
 </urlset>

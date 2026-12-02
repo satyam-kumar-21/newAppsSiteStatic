@@ -2260,6 +2260,96 @@ const appCategories = [
         "icon": "/assets/images/apps/autopilot/icon.png"
       },
       {
+        "title": "Uber Pro Card",
+        "ratings": 4.9,
+        "appurl": "/app/com.branchapp.uberprocard",
+        "icon": "/assets/images/apps/uberprocard/icon.png"
+      },
+      {
+        "title": "Changed: Debt Payoff Manager",
+        "ratings": 3.9,
+        "appurl": "/app/com.changEd.administrator.changedapp_production",
+        "icon": "/assets/images/apps/changed-debt-payoff-manager/icon.png"
+      },
+      {
+        "title": "SuperMoney: Budgeting AI",
+        "ratings": 4.5,
+        "appurl": "/app/com.sm.supermoney.app",
+        "icon": "/assets/images/apps/supermoney/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Communication",
+    "slug": "communication",
+    "apps": [
+      {
+        "title": "WhatsApp",
+        "ratings": 4.6,
+        "appurl": "/app/com.whatsapp",
+        "icon": "/assets/images/apps/whatsapp/icon.png"
+      },
+      {
+        "title": "Messenger",
+        "ratings": 4.7,
+        "appurl": "/app/com.facebook.orca",
+        "icon": "/assets/images/apps/messenger/icon.png"
+      },
+      {
+        "title": "Telegram",
+        "ratings": 3.8,
+        "appurl": "/app/org.telegram.messenger",
+        "icon": "/assets/images/apps/telegram/icon.png"
+      },
+      {
+        "title": "Discord - Talk, Play, Hang Out",
+        "ratings": 4.3,
+        "appurl": "/app/com.discord",
+        "icon": "/assets/images/apps/discord/icon.png"
+      },
+      {
+        "title": "Google Chrome",
+        "ratings": 4.1,
+        "appurl": "/app/com.android.chrome",
+        "icon": "/assets/images/apps/chrome/icon.png"
+      },
+      {
+        "title": "Google Messages",
+        "ratings": 4.6,
+        "appurl": "/app/com.google.android.apps.messaging",
+        "icon": "/assets/images/apps/google-messages/icon.png"
+      },
+      {
+        "title": "Gmail",
+        "ratings": 4.1,
+        "appurl": "/app/com.google.android.gm",
+        "icon": "/assets/images/apps/gmail/icon.png"
+      },
+      {
+        "title": "Google Meet",
+        "ratings": 4.4,
+        "appurl": "/app/com.google.android.apps.tachyon",
+        "icon": "/assets/images/apps/google-meet/icon.png"
+      },
+      {
+        "title": "Contacts",
+        "ratings": 4.3,
+        "appurl": "/app/com.google.android.contacts",
+        "icon": "/assets/images/apps/google-contacts/icon.png"
+      },
+      {
+        "title": "UC Browser-Safe, Fast, Private",
+        "ratings": 4.4,
+        "appurl": "/app/com.UCMobile.intl",
+        "icon": "/assets/images/apps/uc-browser/icon.png"
+      },
+      {
+        "title": "imo-International Calls & Chat",
+        "ratings": 4.4,
+        "appurl": "/app/com.imo.android.imoim",
+        "icon": "/assets/images/apps/imo-international-calls-chat/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
