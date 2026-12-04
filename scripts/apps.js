@@ -2350,6 +2350,312 @@ const appCategories = [
         "icon": "/assets/images/apps/imo-international-calls-chat/icon.png"
       },
       {
+        "title": "Samsung Browser",
+        "ratings": 3.6,
+        "appurl": "/app/com.sec.android.app.sbrowser",
+        "icon": "/assets/images/apps/samsung-browser/icon.png"
+      },
+      {
+        "title": "WhatsApp Business",
+        "ratings": 4.6,
+        "appurl": "/app/com.whatsapp.w4b",
+        "icon": "/assets/images/apps/whatsapp-business/icon.png"
+      },
+      {
+        "title": "Opera: Private Web Browser",
+        "ratings": 4.8,
+        "appurl": "/app/com.opera.browser",
+        "icon": "/assets/images/apps/opera-private-web-browser/icon.png"
+      },
+      {
+        "title": "Opera Mini: Fast Web Browser",
+        "ratings": 4.6,
+        "appurl": "/app/com.opera.mini.native",
+        "icon": "/assets/images/apps/opera-mini-fast-web-browser/icon.png"
+      },
+      {
+        "title": "LINE: Calls & Messages",
+        "ratings": 3.1,
+        "appurl": "/app/jp.naver.line.android",
+        "icon": "/assets/images/apps/line-calls-messages/icon.png"
+      },
+      {
+        "title": "Firefox Fast & Private Browser",
+        "ratings": 4.6,
+        "appurl": "/app/org.mozilla.firefox",
+        "icon": "/assets/images/apps/firefox-fast-private-browser/icon.png"
+      },
+      {
+        "title": "Brave Private Web Browser, VPN",
+        "ratings": 4.8,
+        "appurl": "/app/com.brave.browser",
+        "icon": "/assets/images/apps/brave-private-web-browser-vpn/icon.png"
+      },
+      {
+        "title": "Microsoft Edge",
+        "ratings": 4.7,
+        "appurl": "/app/com.microsoft.emmx",
+        "icon": "/assets/images/apps/microsoft-edge/icon.png"
+      },
+      {
+        "title": "myMetro®",
+        "ratings": 4.7,
+        "appurl": "/app/com.nuance.nmc.sihome.metropcs",
+        "icon": "/assets/images/apps/mymetro/icon.png"
+      },
+      {
+        "title": "WeChat",
+        "ratings": 2.9,
+        "appurl": "/app/com.tencent.mm",
+        "icon": "/assets/images/apps/we-chat/icon.png"
+      },
+      {
+        "title": "Yahoo Mail: Your Email & Inbox",
+        "ratings": 4.2,
+        "appurl": "/app/com.yahoo.mobile.client.android.mail",
+        "icon": "/assets/images/apps/yahoo-mail/icon.png"
+      },
+      {
+        "title": "Wear OS by Google Smartwatch",
+        "ratings": 3.7,
+        "appurl": "/app/com.google.android.wearable.app",
+        "icon": "/assets/images/apps/wear-os/icon.png"
+      },
+      {
+        "title": "SmartWatch & BT Sync Watch App",
+        "ratings": 4.3,
+        "appurl": "/app/com.OnSoft.android.BluetoothChat",
+        "icon": "/assets/images/apps/smart-watch/icon.png"
+      },
+      {
+        "title": "Google Voice",
+        "ratings": 4.1,
+        "appurl": "/app/com.google.android.apps.googlevoice",
+        "icon": "/assets/images/apps/google-voice/icon.png"
+      },
+      {
+        "title": "GroupMe",
+        "ratings": 4.6,
+        "appurl": "/app/com.groupme.android",
+        "icon": "/assets/images/apps/group-me/icon.png"
+      },
+      {
+        "title": "Messages - SMS Texting App",
+        "ratings": 4.4,
+        "appurl": "/app/com.messenger.sms.messages",
+        "icon": "/assets/images/apps/messages-sms-texting-app/icon.png"
+      },
+      {
+        "title": "T-Mobile Scam Shield",
+        "ratings": 4.5,
+        "appurl": "/app/com.tmobile.services.nameid",
+        "icon": "/assets/images/apps/tmobile-scam-shield/icon.png"
+      },
+      {
+        "title": "Nextplus: Phone # Text + Call",
+        "ratings": 4.2,
+        "appurl": "/app/me.nextplus.smsfreetext.phonecalls",
+        "icon": "/assets/images/apps/nextplus/icon.png"
+      },
+      {
+        "title": "Tor Browser",
+        "ratings": 4.5,
+        "appurl": "/app/org.torproject.torbrowser",
+        "icon": "/assets/images/apps/torbrowser/icon.png"
+      },
+      {
+        "title": "Pi Browser",
+        "ratings": 4.2,
+        "appurl": "/app/pi.browser",
+        "icon": "/assets/images/apps/pi-browser/icon.png"
+      },
+      {
+        "title": "Arattai Messenger",
+        "ratings": 4.4,
+        "appurl": "/app/com.aratai.chat",
+        "icon": "/assets/images/apps/arattai-messenger/icon.png"
+      },
+      {
+        "title": "Voice Recorder: Memos & Audio",
+        "ratings": 4.3,
+        "appurl": "/app/com.korrisoft.voice.recorder",
+        "icon": "/assets/images/apps/voice-recorder-memos-audio/icon.png"
+      },
+      {
+        "title": "Robokiller - Spam Call Blocker",
+        "ratings": 3.8,
+        "appurl": "/app/com.robokiller.app",
+        "icon": "/assets/images/apps/robokiller-spam-call-blocker/icon.png"
+      },
+      {
+        "title": "My Tracfone: Account Manager",
+        "ratings": 3.2,
+        "appurl": "/app/com.tracfone.tracfone.myaccount",
+        "icon": "/assets/images/apps/tracfone-myaccount/icon.png"
+      },
+      {
+        "title": "All Email Access: Mail Inbox",
+        "ratings": 4.3,
+        "appurl": "/app/info.myapp.allemailaccess",
+        "icon": "/assets/images/apps/all-email-access/icon.png"
+      },
+      {
+        "title": "bitchat",
+        "ratings": 3.8,
+        "appurl": "/app/com.bitchat.droid",
+        "icon": "/assets/images/apps/bitchat/icon.png"
+      },
+      {
+        "title": "Boost Mobile",
+        "ratings": 4.6,
+        "appurl": "/app/com.dish.wireless.boostone",
+        "icon": "/assets/images/apps/boost-mobile/icon.png"
+      },
+      {
+        "title": "Google Pixel Watch",
+        "ratings": 4.7,
+        "appurl": "/app/com.google.android.apps.wear.companion",
+        "icon": "/assets/images/apps/google-pixel-watch/icon.png"
+      },
+      {
+        "title": "All Email Connect",
+        "ratings": 4.2,
+        "appurl": "/app/com.mail.inbox.allemailaccess",
+        "icon": "/assets/images/apps/all-email/icon.png"
+      },
+      {
+        "title": "Steam Chat",
+        "ratings": 2.5,
+        "appurl": "/app/com.valvesoftware.android.steam.friendsui",
+        "icon": "/assets/images/apps/steam-chat/icon.png"
+      },
+      {
+        "title": "Thunderbird: Free Your Inbox",
+        "ratings": 3.5,
+        "appurl": "/app/net.thunderbird.android",
+        "icon": "/assets/images/apps/thunderbird/icon.png"
+      },
+      {
+        "title": "Watch Duty: Wildfire & Floods",
+        "ratings": 4.8,
+        "appurl": "/app/org.watchduty.app",
+        "icon": "/assets/images/apps/watchduty/icon.png"
+      },
+      {
+        "title": "Comet: AI Browser & Assistant",
+        "ratings": 4.2,
+        "appurl": "/app/ai.perplexity.comet",
+        "icon": "/assets/images/apps/comet-ai-browser/icon.png"
+      },
+      {
+        "title": "Delta Chat",
+        "ratings": 4.3,
+        "appurl": "/app/chat.delta",
+        "icon": "/assets/images/apps/delta-chat/icon.png"
+      },
+      {
+        "title": "BFF: Make friends & meet up",
+        "ratings": 4.5,
+        "appurl": "/app/com.genevachat.prod",
+        "icon": "/assets/images/apps/bff-make-friends/icon.png"
+      },
+      {
+        "title": "Duo Voice - Duo Mobile Calls",
+        "ratings": 4,
+        "appurl": "/app/global.duovoice.android",
+        "icon": "/assets/images/apps/duo-voice/icon.png"
+      },
+      {
+        "title": "Scrolla: fun reels, no stress",
+        "ratings": 4,
+        "appurl": "/app/me.scrolla",
+        "icon": "/assets/images/apps/scrolla/icon.png"
+      },
+      {
+        "title": "Shortwave — AI Email",
+        "ratings": 4.5,
+        "appurl": "/app/com.shortwave.android",
+        "icon": "/assets/images/apps/shortwave-ai-email/icon.png"
+      },
+      {
+        "title": "GPP Remote Viewer",
+        "ratings": 4.1,
+        "appurl": "/app/gpp.remote.control",
+        "icon": "/assets/images/apps/gpp-remote-viewer/icon.png"
+      },
+      {
+        "title": "The X App",
+        "ratings": 2.5,
+        "appurl": "/app/com.uss.xapp",
+        "icon": "/assets/images/apps/x-app/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "News",
+    "slug": "news",
+    "apps": [
+      {
+        "title": "X",
+        "ratings": 4.8,
+        "appurl": "/app/com.twitter.android",
+        "icon": "/assets/images/apps/x/icon.png"
+      },
+      {
+        "title": "Google News - Daily Headlines",
+        "ratings": 4,
+        "appurl": "/app/com.google.android.apps.magazines",
+        "icon": "/assets/images/apps/google-news/icon.png"
+      },
+      {
+        "title": "Opera News: breaking & local",
+        "ratings": 4.5,
+        "appurl": "/app/com.opera.app.news",
+        "icon": "/assets/images/apps/opera-news/icon.png"
+      },
+      {
+        "title": "CNN: Live & Breaking News",
+        "ratings": 4.2,
+        "appurl": "/app/com.cnn.mobile.android.phone",
+        "icon": "/assets/images/apps/cnn-live-news/icon.png"
+      },
+      {
+        "title": "BBC: World News & Stories",
+        "ratings": 3,
+        "appurl": "/app/bbc.mobile.news.ww",
+        "icon": "/assets/images/apps/bbc-world-news/icon.png"
+      },
+      {
+        "title": "FOX News - Daily Breaking News",
+        "ratings": 4.5,
+        "appurl": "/app/com.foxnews.android",
+        "icon": "/assets/images/apps/fox-news/icon.png"
+      },
+      {
+        "title": "CGTN – China Global TV Network",
+        "ratings": 4.3,
+        "appurl": "/app/com.imib.cctv",
+        "icon": "/assets/images/apps/cgtn/icon.png"
+      },
+      {
+        "title": "Quora: the knowledge platform",
+        "ratings": 4,
+        "appurl": "/app/com.quora.android",
+        "icon": "/assets/images/apps/quora/icon.png"
+      },
+      {
+        "title": "Podcast Player",
+        "ratings": 4.8,
+        "appurl": "/app/com.podcast.podcasts",
+        "icon": "/assets/images/apps/podcast-player/icon.png"
+      },
+      {
+        "title": "Test",
+        "ratings": 4.2,
+        "appurl": "/app/com.yahoo.mobile.client.android.yahoo",
+        "icon": "/assets/images/apps/test/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",

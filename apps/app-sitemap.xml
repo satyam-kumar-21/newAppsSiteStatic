@@ -7,6 +7,7 @@
   <url><loc>https://domain.com/apps/productivity</loc></url>
   <url><loc>https://domain.com/apps/finance</loc></url>
   <url><loc>https://domain.com/apps/communication</loc></url>
+  <url><loc>https://domain.com/apps/news</loc></url>
   <url><loc>https://domain.com/app/com.ss.android.ugc.tiktok.pro</loc></url>
   <url><loc>https://domain.com/app/com.google.android.apps.youtube.kids</loc></url>
   <url><loc>https://domain.com/app/com.blink.drama.player</loc></url>
@@ -393,5 +394,55 @@
   <url><loc>https://domain.com/app/com.google.android.contacts</loc></url>
   <url><loc>https://domain.com/app/com.UCMobile.intl</loc></url>
   <url><loc>https://domain.com/app/com.imo.android.imoim</loc></url>
+  <url><loc>https://domain.com/app/com.sec.android.app.sbrowser</loc></url>
+  <url><loc>https://domain.com/app/com.whatsapp.w4b</loc></url>
+  <url><loc>https://domain.com/app/com.opera.browser</loc></url>
+  <url><loc>https://domain.com/app/com.opera.mini.native</loc></url>
+  <url><loc>https://domain.com/app/jp.naver.line.android</loc></url>
+  <url><loc>https://domain.com/app/org.mozilla.firefox</loc></url>
+  <url><loc>https://domain.com/app/com.brave.browser</loc></url>
+  <url><loc>https://domain.com/app/com.microsoft.emmx</loc></url>
+  <url><loc>https://domain.com/app/com.nuance.nmc.sihome.metropcs</loc></url>
+  <url><loc>https://domain.com/app/com.tencent.mm</loc></url>
+  <url><loc>https://domain.com/app/com.yahoo.mobile.client.android.mail</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.wearable.app</loc></url>
+  <url><loc>https://domain.com/app/com.OnSoft.android.BluetoothChat</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.apps.googlevoice</loc></url>
+  <url><loc>https://domain.com/app/com.groupme.android</loc></url>
+  <url><loc>https://domain.com/app/com.messenger.sms.messages</loc></url>
+  <url><loc>https://domain.com/app/com.tmobile.services.nameid</loc></url>
+  <url><loc>https://domain.com/app/me.nextplus.smsfreetext.phonecalls</loc></url>
+  <url><loc>https://domain.com/app/org.torproject.torbrowser</loc></url>
+  <url><loc>https://domain.com/app/pi.browser</loc></url>
+  <url><loc>https://domain.com/app/com.aratai.chat</loc></url>
+  <url><loc>https://domain.com/app/com.korrisoft.voice.recorder</loc></url>
+  <url><loc>https://domain.com/app/com.robokiller.app</loc></url>
+  <url><loc>https://domain.com/app/com.tracfone.tracfone.myaccount</loc></url>
+  <url><loc>https://domain.com/app/info.myapp.allemailaccess</loc></url>
+  <url><loc>https://domain.com/app/com.bitchat.droid</loc></url>
+  <url><loc>https://domain.com/app/com.dish.wireless.boostone</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.apps.wear.companion</loc></url>
+  <url><loc>https://domain.com/app/com.mail.inbox.allemailaccess</loc></url>
+  <url><loc>https://domain.com/app/com.valvesoftware.android.steam.friendsui</loc></url>
+  <url><loc>https://domain.com/app/net.thunderbird.android</loc></url>
+  <url><loc>https://domain.com/app/org.watchduty.app</loc></url>
+  <url><loc>https://domain.com/app/ai.perplexity.comet</loc></url>
+  <url><loc>https://domain.com/app/chat.delta</loc></url>
+  <url><loc>https://domain.com/app/com.genevachat.prod</loc></url>
+  <url><loc>https://domain.com/app/global.duovoice.android</loc></url>
+  <url><loc>https://domain.com/app/me.scrolla</loc></url>
+  <url><loc>https://domain.com/app/com.shortwave.android</loc></url>
+  <url><loc>https://domain.com/app/gpp.remote.control</loc></url>
+  <url><loc>https://domain.com/app/com.uss.xapp</loc></url>
+  <url><loc>https://domain.com/app/com.twitter.android</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.apps.magazines</loc></url>
+  <url><loc>https://domain.com/app/com.opera.app.news</loc></url>
+  <url><loc>https://domain.com/app/com.cnn.mobile.android.phone</loc></url>
+  <url><loc>https://domain.com/app/bbc.mobile.news.ww</loc></url>
+  <url><loc>https://domain.com/app/com.foxnews.android</loc></url>
+  <url><loc>https://domain.com/app/com.imib.cctv</loc></url>
+  <url><loc>https://domain.com/app/com.quora.android</loc></url>
+  <url><loc>https://domain.com/app/com.podcast.podcasts</loc></url>
+  <url><loc>https://domain.com/app/com.yahoo.mobile.client.android.yahoo</loc></url>
   <url><loc>https://domain.com/app/test</loc></url>
 </urlset>
