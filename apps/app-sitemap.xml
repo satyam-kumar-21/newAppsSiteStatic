@@ -444,5 +444,16 @@
   <url><loc>https://domain.com/app/com.quora.android</loc></url>
   <url><loc>https://domain.com/app/com.podcast.podcasts</loc></url>
   <url><loc>https://domain.com/app/com.yahoo.mobile.client.android.yahoo</loc></url>
+  <url><loc>https://domain.com/app/com.abc.abcnews</loc></url>
+  <url><loc>https://domain.com/app/com.huffingtonpost.android</loc></url>
+  <url><loc>https://domain.com/app/com.july.ndtv</loc></url>
+  <url><loc>https://domain.com/app/com.medium.reader</loc></url>
+  <url><loc>https://domain.com/app/com.microsoft.amp.apps.bingnews</loc></url>
+  <url><loc>https://domain.com/app/com.usatoday.android.news</loc></url>
+  <url><loc>https://domain.com/app/com.weather.forecast.news</loc></url>
+  <url><loc>https://domain.com/app/com.zumobi.msnbc</loc></url>
+  <url><loc>https://domain.com/app/ma.safe.bnus</loc></url>
+  <url><loc>https://domain.com/app/org.npr.android.news</loc></url>
+  <url><loc>https://domain.com/app/ca.cbc.mobile.android.cbcnewsandroidwebview</loc></url>
   <url><loc>https://domain.com/app/test</loc></url>
 </urlset>

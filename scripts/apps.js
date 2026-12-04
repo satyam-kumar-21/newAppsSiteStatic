@@ -2650,9 +2650,75 @@ const appCategories = [
         "icon": "/assets/images/apps/podcast-player/icon.png"
       },
       {
+        "title": "Yahoo News: Daily News For You",
+        "ratings": 4.5,
+        "appurl": "/app/com.yahoo.mobile.client.android.yahoo",
+        "icon": "/assets/images/apps/yahoo-news/icon.png"
+      },
+      {
+        "title": "ABC News: Live & Breaking",
+        "ratings": 3.3,
+        "appurl": "/app/com.abc.abcnews",
+        "icon": "/assets/images/apps/abc-news/icon.png"
+      },
+      {
+        "title": "HuffPost - News & Politics",
+        "ratings": 3.9,
+        "appurl": "/app/com.huffingtonpost.android",
+        "icon": "/assets/images/apps/huffpost/icon.png"
+      },
+      {
+        "title": "NDTV News",
+        "ratings": 4.2,
+        "appurl": "/app/com.july.ndtv",
+        "icon": "/assets/images/apps/ndtv/icon.png"
+      },
+      {
+        "title": "Medium: Read & Write Stories",
+        "ratings": 4.7,
+        "appurl": "/app/com.medium.reader",
+        "icon": "/assets/images/apps/medium/icon.png"
+      },
+      {
+        "title": "MSN",
+        "ratings": 4.5,
+        "appurl": "/app/com.microsoft.amp.apps.bingnews",
+        "icon": "/assets/images/apps/msn/icon.png"
+      },
+      {
+        "title": "USA TODAY: US & Breaking News",
+        "ratings": 4.2,
+        "appurl": "/app/com.usatoday.android.news",
+        "icon": "/assets/images/apps/usa-today/icon.png"
+      },
+      {
+        "title": "Local Weather News - Radar",
+        "ratings": 4.3,
+        "appurl": "/app/com.weather.forecast.news",
+        "icon": "/assets/images/apps/local-weather-news/icon.png"
+      },
+      {
+        "title": "NBC News: Breaking News & Live",
+        "ratings": 4.4,
+        "appurl": "/app/com.zumobi.msnbc",
+        "icon": "/assets/images/apps/nbc-news/icon.png"
+      },
+      {
+        "title": "US Breaking News: Local & News",
+        "ratings": 4.5,
+        "appurl": "/app/ma.safe.bnus",
+        "icon": "/assets/images/apps/us-breaking-news/icon.png"
+      },
+      {
+        "title": "NPR: National & Local News",
+        "ratings": 4.8,
+        "appurl": "/app/org.npr.android.news",
+        "icon": "/assets/images/apps/npr-national-and-local-news/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
-        "appurl": "/app/com.yahoo.mobile.client.android.yahoo",
+        "appurl": "/app/ca.cbc.mobile.android.cbcnewsandroidwebview",
         "icon": "/assets/images/apps/test/icon.png"
       },
       {
