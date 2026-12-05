@@ -2716,10 +2716,280 @@ const appCategories = [
         "icon": "/assets/images/apps/npr-national-and-local-news/icon.png"
       },
       {
-        "title": "Test",
-        "ratings": 4.2,
+        "title": "CBC News: Breaking & Local",
+        "ratings": 4.6,
         "appurl": "/app/ca.cbc.mobile.android.cbcnewsandroidwebview",
-        "icon": "/assets/images/apps/test/icon.png"
+        "icon": "/assets/images/apps/cbc-news-breaking-local/icon.png"
+      },
+      {
+        "title": "FOX Nation: Celebrate America",
+        "ratings": 3.9,
+        "appurl": "/app/com.fng.foxnation",
+        "icon": "/assets/images/apps/fox-nation/icon.png"
+      },
+      {
+        "title": "Business Insider: News & more",
+        "ratings": 3.7,
+        "appurl": "/app/com.freerange360.mpp.businessinsider",
+        "icon": "/assets/images/apps/business-insider/icon.png"
+      },
+      {
+        "title": "Apex News: Breaking & Local",
+        "ratings": 4.5,
+        "appurl": "/app/com.opera.app.news.us",
+        "icon": "/assets/images/apps/apex-news/icon.png"
+      },
+      {
+        "title": "E! News",
+        "ratings": 4.3,
+        "appurl": "/app/com.rhythmnewmedia.android.e",
+        "icon": "/assets/images/apps/e-news/icon.png"
+      },
+      {
+        "title": "The Epoch Times: Breaking News",
+        "ratings": 4.8,
+        "appurl": "/app/com.theepochtimes.news",
+        "icon": "/assets/images/apps/epoch-times/icon.png"
+      },
+      {
+        "title": "CBS News - Live Breaking News",
+        "ratings": 4,
+        "appurl": "/app/com.treemolabs.apps.cbsnews",
+        "icon": "/assets/images/apps/cbs-news/icon.png"
+      },
+      {
+        "title": "Spectrum News: Local Stories",
+        "ratings": 4.1,
+        "appurl": "/app/com.twcable.twcnews",
+        "icon": "/assets/images/apps/spectrum-news/icon.png"
+      },
+      {
+        "title": "The Washington Post",
+        "ratings": 4.4,
+        "appurl": "/app/com.washingtonpost.android",
+        "icon": "/assets/images/apps/washington-post/icon.png"
+      },
+      {
+        "title": "Daily Wire",
+        "ratings": 4.2,
+        "appurl": "/app/com.dailywire.thedailywire",
+        "icon": "/assets/images/apps/daily-wire/icon.png"
+      },
+      {
+        "title": "TRUMP NEWS 2024",
+        "ratings": 4.2,
+        "appurl": "/app/com.andromo.dev231870.app482676",
+        "icon": "/assets/images/apps/trump-news-2024/icon.png"
+      },
+      {
+        "title": "Ground News",
+        "ratings": 4.4,
+        "appurl": "/app/com.checkitt",
+        "icon": "/assets/images/apps/ground-news/icon.png"
+      },
+      {
+        "title": "Court TV",
+        "ratings": 3.9,
+        "appurl": "/app/com.courttv",
+        "icon": "/assets/images/apps/courttv/icon.png"
+      },
+      {
+        "title": "Tampa Bay 28",
+        "ratings": 3.9,
+        "appurl": "/app/com.mylocaltv.wfts",
+        "icon": "/assets/images/apps/tampa-bay/icon.png"
+      },
+      {
+        "title": "MS NOW: Live & Breaking News",
+        "ratings": 4.6,
+        "appurl": "/app/com.nbcnews.msnbc.mobile",
+        "icon": "/assets/images/apps/ms-now/icon.png"
+      },
+      {
+        "title": "NewsNation",
+        "ratings": 3.3,
+        "appurl": "/app/com.nexstar.newsnation",
+        "icon": "/assets/images/apps/newsnation/icon.png"
+      },
+      {
+        "title": "The Hill",
+        "ratings": 2.8,
+        "appurl": "/app/com.thehill.thehill",
+        "icon": "/assets/images/apps/the-hill/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Travel",
+    "slug": "travel",
+    "apps": [
+      {
+        "title": "Google Maps",
+        "ratings": 3.4,
+        "appurl": "/app/com.google.android.apps.maps",
+        "icon": "/assets/images/apps/google-maps/icon.png"
+      },
+      {
+        "title": "Booking.com: Hotels & Travel",
+        "ratings": 4.8,
+        "appurl": "/app/com.booking",
+        "icon": "/assets/images/apps/booking-com/icon.png"
+      },
+      {
+        "title": "Google Maps Go",
+        "ratings": 4.1,
+        "appurl": "/app/com.google.android.apps.mapslite",
+        "icon": "/assets/images/apps/google-maps-go/icon.png"
+      },
+      {
+        "title": "Google Earth",
+        "ratings": 3.8,
+        "appurl": "/app/com.google.earth",
+        "icon": "/assets/images/apps/google-earth/icon.png"
+      },
+      {
+        "title": "Grab - Taxi & Food Delivery",
+        "ratings": 4.8,
+        "appurl": "/app/com.grabtaxi.passenger",
+        "icon": "/assets/images/apps/grab/icon.png"
+      },
+      {
+        "title": "Instabridge: WiFi Hotspot Map",
+        "ratings": 4.2,
+        "appurl": "/app/com.instabridge.android",
+        "icon": "/assets/images/apps/instabridge/icon.png"
+      },
+      {
+        "title": "ixigo Train, Bus, Metro Ticket",
+        "ratings": 4.7,
+        "appurl": "/app/com.ixigo.train.ixitrain",
+        "icon": "/assets/images/apps/ixigo/icon.png"
+      },
+      {
+        "title": "Tripadvisor: Plan & Book Trips",
+        "ratings": 4.5,
+        "appurl": "/app/com.tripadvisor.tripadvisor",
+        "icon": "/assets/images/apps/tripadvisor/icon.png"
+      },
+      {
+        "title": "Trip.com: Book Flights, Hotels",
+        "ratings": 4.7,
+        "appurl": "/app/ctrip.english",
+        "icon": "/assets/images/apps/trip-com/icon.png"
+      },
+      {
+        "title": "American Airlines",
+        "ratings": 4.8,
+        "appurl": "/app/com.aa.android",
+        "icon": "/assets/images/apps/american-airlines/icon.png"
+      },
+      {
+        "title": "Fly Delta",
+        "ratings": 4.8,
+        "appurl": "/app/com.delta.mobile.android",
+        "icon": "/assets/images/apps/fly-delta/icon.png"
+      },
+      {
+        "title": "Hilton Honors: Book Hotels",
+        "ratings": 4.4,
+        "appurl": "/app/com.hilton.android.hhonors",
+        "icon": "/assets/images/apps/hilton-honors/icon.png"
+      },
+      {
+        "title": "Geo Tracker - GPS tracker",
+        "ratings": 4.4,
+        "appurl": "/app/com.ilyabogdanovich.geotracker",
+        "icon": "/assets/images/apps/geo-tracker/icon.png"
+      },
+      {
+        "title": "Lime - #RideGreen",
+        "ratings": 4.9,
+        "appurl": "/app/com.limebike",
+        "icon": "/assets/images/apps/lime-ridegreen/icon.png"
+      },
+      {
+        "title": "Marriott Bonvoy: Book Hotels",
+        "ratings": 4.9,
+        "appurl": "/app/com.marriott.mrt",
+        "icon": "/assets/images/apps/marriott-bonvoy/icon.png"
+      },
+      {
+        "title": "Currency Converter Offline",
+        "ratings": 4.7,
+        "appurl": "/app/com.mezhevikin.converter",
+        "icon": "/assets/images/apps/currency-converter-offline/icon.png"
+      },
+      {
+        "title": "Southwest Airlines: Travel App",
+        "ratings": 4.4,
+        "appurl": "/app/com.southwestairlines.mobile",
+        "icon": "/assets/images/apps/southwest-airlines/icon.png"
+      },
+      {
+        "title": "United Airlines",
+        "ratings": 4.7,
+        "appurl": "/app/com.united.mobile.android",
+        "icon": "/assets/images/apps/united-airlines/icon.png"
+      },
+      {
+        "title": "Upside: Gas & Food Cash Back",
+        "ratings": 4.6,
+        "appurl": "/app/com.upside.consumer.android",
+        "icon": "/assets/images/apps/upside/icon.png"
+      },
+      {
+        "title": "GasBuddy: Find & Pay for Gas",
+        "ratings": 2.8,
+        "appurl": "/app/gbis.gbandroid",
+        "icon": "/assets/images/apps/gasbuddy/icon.png"
+      },
+      {
+        "title": "Bird — Ride Electric",
+        "ratings": 4.8,
+        "appurl": "/app/co.bird.android",
+        "icon": "/assets/images/apps/bird-ride-electric/icon.png"
+      },
+      {
+        "title": "Air India: Book Flight Tickets",
+        "ratings": 4.5,
+        "appurl": "/app/com.bets.airindia.ui",
+        "icon": "/assets/images/apps/air-india/icon.png"
+      },
+      {
+        "title": "My Disney Experience",
+        "ratings": 4.5,
+        "appurl": "/app/com.disney.wdw.android",
+        "icon": "/assets/images/apps/my-disney-experience/icon.png"
+      },
+      {
+        "title": "Frontier Airlines",
+        "ratings": 4.7,
+        "appurl": "/app/com.flyfrontier.android",
+        "icon": "/assets/images/apps/frontier-airlines/icon.png"
+      },
+      {
+        "title": "Allegiant Airlines",
+        "ratings": 3.2,
+        "appurl": "/app/com.lixar.allegiant",
+        "icon": "/assets/images/apps/allegiant-airlines/icon.png"
+      },
+      {
+        "title": "Turo — Better car rental",
+        "ratings": 4.9,
+        "appurl": "/app/com.relayrides.android.relayrides",
+        "icon": "/assets/images/apps/turo-better-car-rental/icon.png"
+      },
+      {
+        "title": "U-Haul: Moving Made Easier®",
+        "ratings": 2.8,
+        "appurl": "/app/com.uhaul.android.myuhaul",
+        "icon": "/assets/images/apps/u-haul/icon.png"
+      },
+      {
+        "title": "Alaska Hawaiian",
+        "ratings": 4.1,
+        "appurl": "/app/com.alaskaairlines.android",
+        "icon": "/assets/images/apps/alaska-airlines/icon.png"
       },
       {
         "title": "Test",
