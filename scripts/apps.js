@@ -2992,6 +2992,396 @@ const appCategories = [
         "icon": "/assets/images/apps/alaska-airlines/icon.png"
       },
       {
+        "title": "Avis Car Rental",
+        "ratings": 4.6,
+        "appurl": "/app/com.avis.androidapp",
+        "icon": "/assets/images/apps/avis-car-rental/icon.png"
+      },
+      {
+        "title": "earnify",
+        "ratings": 4.7,
+        "appurl": "/app/com.bp.app.bpme.global.ros",
+        "icon": "/assets/images/apps/earnify/icon.png"
+      },
+      {
+        "title": "Carnival HUB",
+        "ratings": 4.6,
+        "appurl": "/app/com.carnival.android",
+        "icon": "/assets/images/apps/carnival-hub/icon.png"
+      },
+      {
+        "title": "CLEAR - Travel & Experiences",
+        "ratings": 4.2,
+        "appurl": "/app/com.clearme.clearapp",
+        "icon": "/assets/images/apps/clear-travel/icon.png"
+      },
+      {
+        "title": "VeriFLY: Fast Digital Identity",
+        "ratings": 4.1,
+        "appurl": "/app/com.daon.glide.person.android",
+        "icon": "/assets/images/apps/verifly/icon.png"
+      },
+      {
+        "title": "Disneyland®",
+        "ratings": 4.5,
+        "appurl": "/app/com.disney.wdpro.dlr",
+        "icon": "/assets/images/apps/disneyland/icon.png"
+      },
+      {
+        "title": "JetBlue",
+        "ratings": 4.5,
+        "appurl": "/app/com.jetblue.JetBlueAndroid",
+        "icon": "/assets/images/apps/jetblue/icon.png"
+      },
+      {
+        "title": "Speedway: Rewards & Shopping",
+        "ratings": 4.9,
+        "appurl": "/app/com.speedway.mobile",
+        "icon": "/assets/images/apps/speedway/icon.png"
+      },
+      {
+        "title": "Viator Tours & Attractions",
+        "ratings": 4.9,
+        "appurl": "/app/com.viator.mobile.android",
+        "icon": "/assets/images/apps/viator-tours/icon.png"
+      },
+      {
+        "title": "MyTSA",
+        "ratings": 3.8,
+        "appurl": "/app/gov.dhs.tsa.mytsa",
+        "icon": "/assets/images/apps/mytsa/icon.png"
+      },
+      {
+        "title": "Princess Cruises",
+        "ratings": 4.6,
+        "appurl": "/app/com.carnival.gxi.princesscruises",
+        "icon": "/assets/images/apps/princesscruises/icon.png"
+      },
+      {
+        "title": "Maps Driving Directions",
+        "ratings": 4.4,
+        "appurl": "/app/com.freemaps.direction.directions",
+        "icon": "/assets/images/apps/maps-driving-directions/icon.png"
+      },
+      {
+        "title": "Capital One Travel",
+        "ratings": 4.8,
+        "appurl": "/app/com.capitalone.travel.app",
+        "icon": "/assets/images/apps/capitalone-travel/icon.png"
+      },
+      {
+        "title": "Mobile Passport Control",
+        "ratings": 4.9,
+        "appurl": "/app/gov.dhs.cbp.pspd.mpc",
+        "icon": "/assets/images/apps/mobile-passport-control/icon.png"
+      },
+      {
+        "title": "New York Mobile ID",
+        "ratings": 4.2,
+        "appurl": "/app/com.idemia.mobileid.us.ny",
+        "icon": "/assets/images/apps/new-york-mobile-id/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Photography",
+    "slug": "photography",
+    "apps": [
+      {
+        "title": "Google Photos",
+        "ratings": 4.4,
+        "appurl": "/app/com.google.android.apps.photos",
+        "icon": "/assets/images/apps/google-photos/icon.png"
+      },
+      {
+        "title": "Video Editor & Maker - InShot",
+        "ratings": 4.8,
+        "appurl": "/app/com.camerasideas.instashot",
+        "icon": "/assets/images/apps/video-editor-and-maker/icon.png"
+      },
+      {
+        "title": "B612 AI Photo&Video Editor",
+        "ratings": 4,
+        "appurl": "/app/com.linecorp.b612.android",
+        "icon": "/assets/images/apps/b612/icon.png"
+      },
+      {
+        "title": "Lightroom Photo Editor & Video",
+        "ratings": 4.5,
+        "appurl": "/app/com.adobe.lrmobile",
+        "icon": "/assets/images/apps/lightroom/icon.png"
+      },
+      {
+        "title": "Photoshop Express Photo Editor",
+        "ratings": 4.5,
+        "appurl": "/app/com.adobe.psmobile",
+        "icon": "/assets/images/apps/photoshop-express/icon.png"
+      },
+      {
+        "title": "BeautyPlus-Selfie Photo Editor",
+        "ratings": 4.5,
+        "appurl": "/app/com.commsource.beautyplus",
+        "icon": "/assets/images/apps/beautyplus/icon.png"
+      },
+      {
+        "title": "GPS Map Camera - Job Timestamp",
+        "ratings": 3.8,
+        "appurl": "/app/com.gpsmapcamera.geotagginglocationonphoto",
+        "icon": "/assets/images/apps/gpsmapcamera/icon.png"
+      },
+      {
+        "title": "Background Eraser",
+        "ratings": 4.2,
+        "appurl": "/app/com.handycloset.android.eraser",
+        "icon": "/assets/images/apps/background-eraser/icon.png"
+      },
+      {
+        "title": "Photoroom: AI Photo & Video",
+        "ratings": 4.7,
+        "appurl": "/app/com.photoroom.app",
+        "icon": "/assets/images/apps/photoroom/icon.png"
+      },
+      {
+        "title": "Pixlr AI Photo & Video Editor",
+        "ratings": 3.3,
+        "appurl": "/app/com.pixlr.express",
+        "icon": "/assets/images/apps/pixlr/icon.png"
+      },
+      {
+        "title": "Collage Maker | Photo Editor",
+        "ratings": 4.9,
+        "appurl": "/app/photoeditor.layout.collagemaker",
+        "icon": "/assets/images/apps/collagemaker/icon.png"
+      },
+      {
+        "title": "Amazon Photos: Photo & Video",
+        "ratings": 4.7,
+        "appurl": "/app/com.amazon.clouddrive.photos",
+        "icon": "/assets/images/apps/amazon-photos/icon.png"
+      },
+      {
+        "title": "FaceLab - Face Age, AI Haircut",
+        "ratings": 3.8,
+        "appurl": "/app/com.lyrebirdstudio.facelab",
+        "icon": "/assets/images/apps/facelab/icon.png"
+      },
+      {
+        "title": "BeautyCam-AI Photo Editor",
+        "ratings": 3.8,
+        "appurl": "/app/com.meitu.meiyancamera",
+        "icon": "/assets/images/apps/beautycam-ai/icon.png"
+      },
+      {
+        "title": "PixVerse: AI Video Generator",
+        "ratings": 4.4,
+        "appurl": "/app/com.pixverseai.pixverse",
+        "icon": "/assets/images/apps/pixverse/icon.png"
+      },
+      {
+        "title": "Hypic - Photo Editor & AI Art",
+        "ratings": 2.9,
+        "appurl": "/app/com.xt.retouchoversea",
+        "icon": "/assets/images/apps/hypic/icon.png"
+      },
+      {
+        "title": "Open Camera",
+        "ratings": 4,
+        "appurl": "/app/net.sourceforge.opencamera",
+        "icon": "/assets/images/apps/opencamera/icon.png"
+      },
+      {
+        "title": "AI Photo Editor - Lumii",
+        "ratings": 4.7,
+        "appurl": "/app/photo.editor.photoeditor.filtersforpictures",
+        "icon": "/assets/images/apps/ai-photo-editor-lumii/icon.png"
+      },
+      {
+        "title": "Background remover - remove.bg",
+        "ratings": 3.5,
+        "appurl": "/app/bg.remove.android",
+        "icon": "/assets/images/apps/background-remover/icon.png"
+      },
+      {
+        "title": "AI Mirror: AI Photo & Video",
+        "ratings": 4.2,
+        "appurl": "/app/com.ai.polyverse.mirror",
+        "icon": "/assets/images/apps/ai-mirror/icon.png"
+      },
+      {
+        "title": "Lensa: photo editor & AI art",
+        "ratings": 4.1,
+        "appurl": "/app/com.lensa.app",
+        "icon": "/assets/images/apps/lensa/icon.png"
+      },
+      {
+        "title": "FreePrints",
+        "ratings": 4.8,
+        "appurl": "/app/com.photoaffections.freeprints",
+        "icon": "/assets/images/apps/freeprints/icon.png"
+      },
+      {
+        "title": "Shutterfly: Prints Cards Gifts",
+        "ratings": 4.5,
+        "appurl": "/app/com.shutterfly",
+        "icon": "/assets/images/apps/shutterfly/icon.png"
+      },
+      {
+        "title": "Gallery - photo gallery, album",
+        "ratings": 4.7,
+        "appurl": "/app/gallery.photomanager.picturegalleryapp.imagegallery",
+        "icon": "/assets/images/apps/gallery-photo-gallery-album/icon.png"
+      },
+      {
+        "title": "Time Warp Scan - Face Scan",
+        "ratings": 4.5,
+        "appurl": "/app/timewarpscanner.facescan.timewarp.timewarpscan",
+        "icon": "/assets/images/apps/time-warp-scan-face-scan/icon.png"
+      },
+      {
+        "title": "Pixelup - AI Photo Enhancer",
+        "ratings": 3.9,
+        "appurl": "/app/com.codeway.pixelup",
+        "icon": "/assets/images/apps/pixelup/icon.png"
+      },
+      {
+        "title": "Retouch Remove Objects Editor",
+        "ratings": 4.6,
+        "appurl": "/app/com.magic.retouch",
+        "icon": "/assets/images/apps/retouch/icon.png"
+      },
+      {
+        "title": "SketchMe - Sketch Photo Editor",
+        "ratings": 4.3,
+        "appurl": "/app/com.thmobile.sketchphotomaker",
+        "icon": "/assets/images/apps/sketchphotomaker/icon.png"
+      },
+      {
+        "title": "Face Me: AI Art Photo Editor",
+        "ratings": 3.9,
+        "appurl": "/app/com.ai.photoeditor.fx",
+        "icon": "/assets/images/apps/face-me/icon.png"
+      },
+      {
+        "title": "Blackmagic Camera",
+        "ratings": 4.7,
+        "appurl": "/app/com.blackmagicdesign.android.blackmagiccam",
+        "icon": "/assets/images/apps/blackmagic-camera/icon.png"
+      },
+      {
+        "title": "PhotoCircle",
+        "ratings": 4.8,
+        "appurl": "/app/com.circle38.photocircle",
+        "icon": "/assets/images/apps/photocircle/icon.png"
+      },
+      {
+        "title": "GoArt - AI Art Image Generator",
+        "ratings": 4.3,
+        "appurl": "/app/com.everimaging.goart",
+        "icon": "/assets/images/apps/goart/icon.png"
+      },
+      {
+        "title": "Hula - AI Video Generator",
+        "ratings": 4.4,
+        "appurl": "/app/com.prequelapp.hula",
+        "icon": "/assets/images/apps/hula-ai-video-generator/icon.png"
+      },
+      {
+        "title": "Skylight Frame",
+        "ratings": 4,
+        "appurl": "/app/com.skylightframe.mobile",
+        "icon": "/assets/images/apps/skylight-frame/icon.png"
+      },
+      {
+        "title": "PicFusion Lab",
+        "ratings": 3.4,
+        "appurl": "/app/com.xphotokit.picfusionlab",
+        "icon": "/assets/images/apps/picfusion-lab/icon.png"
+      },
+      {
+        "title": "Remove Objects - Photo Editor",
+        "ratings": 4.6,
+        "appurl": "/app/photoeditor.photoretouch.removeobjects.retouch",
+        "icon": "/assets/images/apps/remove-objects-photo-editor/icon.png"
+      },
+      {
+        "title": "Shots - AI Photo & Video Maker",
+        "ratings": 4.7,
+        "appurl": "/app/com.deepix.animefypic",
+        "icon": "/assets/images/apps/shots-ai-photo-video-maker/icon.png"
+      },
+      {
+        "title": "Photo Location: GPS Map Camera",
+        "ratings": 4.3,
+        "appurl": "/app/com.gpscamera.photolocation.gpsmap.app",
+        "icon": "/assets/images/apps/gpscamera/icon.png"
+      },
+      {
+        "title": "Photo Prints+",
+        "ratings": 4.8,
+        "appurl": "/app/com.meamobile.photoprintsplus",
+        "icon": "/assets/images/apps/photoprintsplus/icon.png"
+      },
+      {
+        "title": "Time Warp Scan Cam&Face Filter",
+        "ratings": 4.4,
+        "appurl": "/app/com.timewarp.scanface.selfiephotoeditor.videopopulartiktok",
+        "icon": "/assets/images/apps/timewarp/icon.png"
+      },
+      {
+        "title": "VibeMe AI: Playable Studio",
+        "ratings": 4.4,
+        "appurl": "/app/com.ztgame.vibeme",
+        "icon": "/assets/images/apps/vibeme/icon.png"
+      },
+      {
+        "title": "Picta x CVS Photo Print",
+        "ratings": 4.8,
+        "appurl": "/app/com.pictarine.photoprint.cvs",
+        "icon": "/assets/images/apps/picta-x-cvs-photo-print/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Video",
+    "slug": "video",
+    "apps": [
+      {
+        "title": "YouTube",
+        "ratings": 3.8,
+        "appurl": "/app/com.google.android.youtube",
+        "icon": "/assets/images/apps/youtube/icon.png"
+      },
+      {
+        "title": "Google TV",
+        "ratings": 3.9,
+        "appurl": "/app/com.google.android.videos",
+        "icon": "/assets/images/apps/google-tv/icon.png"
+      },
+      {
+        "title": "CapCut - Video Editor",
+        "ratings": 3.6,
+        "appurl": "/app/com.lemon.lvoverseas",
+        "icon": "/assets/images/apps/capcut/icon.png"
+      },
+      {
+        "title": "MX Player",
+        "ratings": 4.2,
+        "appurl": "/app/com.mxtech.videoplayer.ad",
+        "icon": "/assets/images/apps/mxplayer/icon.png"
+      },
+      {
+        "title": "Kwai - Video & Drama",
+        "ratings": 4,
+        "appurl": "/app/com.kwai.video",
+        "icon": "/assets/images/apps/kwai/icon.png"
+      },
+      {
+        "title": "VLC for Android",
+        "ratings": 4.1,
+        "appurl": "/app/org.videolan.vlc",
+        "icon": "/assets/images/apps/vlc-for-android/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
