@@ -3382,6 +3382,216 @@ const appCategories = [
         "icon": "/assets/images/apps/vlc-for-android/icon.png"
       },
       {
+        "title": "PowerDirector - Video Editor",
+        "ratings": 4.2,
+        "appurl": "/app/com.cyberlink.powerdirector.DRA140225_01",
+        "icon": "/assets/images/apps/powerdirector/icon.png"
+      },
+      {
+        "title": "YouTube Studio",
+        "ratings": 4.3,
+        "appurl": "/app/com.google.android.apps.youtube.creator",
+        "icon": "/assets/images/apps/youtube-studio/icon.png"
+      },
+      {
+        "title": "Edits: Video Editor",
+        "ratings": 4.7,
+        "appurl": "/app/com.instagram.basel",
+        "icon": "/assets/images/apps/edits-video-editor/icon.png"
+      },
+      {
+        "title": "KineMaster - AI Video Editor",
+        "ratings": 4.5,
+        "appurl": "/app/com.nexstreaming.app.kinemasterfree",
+        "icon": "/assets/images/apps/kinemaster/icon.png"
+      },
+      {
+        "title": "PLAYit-All in One Video Player",
+        "ratings": 4.5,
+        "appurl": "/app/com.playit.videoplayer",
+        "icon": "/assets/images/apps/playit/icon.png"
+      },
+      {
+        "title": "Filmora: AI Video Editor&Maker",
+        "ratings": 4,
+        "appurl": "/app/com.wondershare.filmorago",
+        "icon": "/assets/images/apps/filmora/icon.png"
+      },
+      {
+        "title": "Video Editor & Maker VideoShow",
+        "ratings": 4.5,
+        "appurl": "/app/com.xvideostudio.videoeditor",
+        "icon": "/assets/images/apps/videoeditor-maker-videoshow/icon.png"
+      },
+      {
+        "title": "Screen Recorder Video Recorder",
+        "ratings": 4.4,
+        "appurl": "/app/screenrecorder.recorder.editor",
+        "icon": "/assets/images/apps/screen-recorder-video-recorder/icon.png"
+      },
+      {
+        "title": "VN: Photo & Video Editor",
+        "ratings": 4.7,
+        "appurl": "/app/com.frontrow.vlog",
+        "icon": "/assets/images/apps/vn-photo-video-editor/icon.png"
+      },
+      {
+        "title": "GIPHY: GIFs, Stickers & Clips",
+        "ratings": 3.7,
+        "appurl": "/app/com.giphy.messenger",
+        "icon": "/assets/images/apps/giphy-gifs/icon.png"
+      },
+      {
+        "title": "Mivi : Music & AI Video Maker",
+        "ratings": 4.4,
+        "appurl": "/app/com.picslab.neon.editor",
+        "icon": "/assets/images/apps/mivi-music-ai-video-maker/icon.png"
+      },
+      {
+        "title": "VITA - Video Editor & Maker",
+        "ratings": 4.2,
+        "appurl": "/app/com.snowcorp.vita",
+        "icon": "/assets/images/apps/vita/icon.png"
+      },
+      {
+        "title": "TikTok Studio",
+        "ratings": 4.4,
+        "appurl": "/app/com.ss.android.tt.creator",
+        "icon": "/assets/images/apps/tiktok-studio/icon.png"
+      },
+      {
+        "title": "Cast to TV, Chromecast & Roku",
+        "ratings": 4.5,
+        "appurl": "/app/cast.video.screenmirroring.casttotv",
+        "icon": "/assets/images/apps/cast-to-tv-chromecast-roku/icon.png"
+      },
+      {
+        "title": "Calculator - photo vault",
+        "ratings": 4.8,
+        "appurl": "/app/com.hld.anzenbokusucal",
+        "icon": "/assets/images/apps/calculator-photo-vault/icon.png"
+      },
+      {
+        "title": "IPTV Online Player: Live TV",
+        "ratings": 2.6,
+        "appurl": "/app/com.iptv.online.player.live.tvplayer",
+        "icon": "/assets/images/apps/iptv-online-player-live-tv/icon.png"
+      },
+      {
+        "title": "YTV Player",
+        "ratings": 4.4,
+        "appurl": "/app/com.ytv.player",
+        "icon": "/assets/images/apps/ytv-player/icon.png"
+      },
+      {
+        "title": "Remote for Samsung TV",
+        "ratings": 4.5,
+        "appurl": "/app/ir.remote.smg.tv",
+        "icon": "/assets/images/apps/remote-for-samsung-tv/icon.png"
+      },
+      {
+        "title": "AI Video Editor: ShotCut AI",
+        "ratings": 4.2,
+        "appurl": "/app/video.editor.videomaker.effects.fx",
+        "icon": "/assets/images/apps/ai-video-editor-shotcut/icon.png"
+      },
+      {
+        "title": "Videoleap: AI Editor",
+        "ratings": 4.5,
+        "appurl": "/app/com.lightricks.videoleap",
+        "icon": "/assets/images/apps/videoleap/icon.png"
+      },
+      {
+        "title": "Roku Remote Control: RoByte",
+        "ratings": 4.5,
+        "appurl": "/app/com.tinybyteapps.robyte",
+        "icon": "/assets/images/apps/robyte/icon.png"
+      },
+      {
+        "title": "Vimeo Create - Video Editor",
+        "ratings": 4.5,
+        "appurl": "/app/com.vimeocreate.videoeditor.moviemaker",
+        "icon": "/assets/images/apps/vimeo-create-video-editor/icon.png"
+      },
+      {
+        "title": "Yi iot",
+        "ratings": 2.5,
+        "appurl": "/app/com.yunyi.smartcamera",
+        "icon": "/assets/images/apps/yi-iot/icon.png"
+      },
+      {
+        "title": "All Video Downloader: HD Saver",
+        "ratings": 3.4,
+        "appurl": "/app/video.videodownloader.movie.downloader",
+        "icon": "/assets/images/apps/all-video-downloader-hd-saver/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Audio",
+    "slug": "audio",
+    "apps": [
+      {
+        "title": "YouTube Music",
+        "ratings": 4.4,
+        "appurl": "/app/com.google.android.apps.youtube.music",
+        "icon": "/assets/images/apps/youtube-music/icon.png"
+      },
+      {
+        "title": "Samsung Music",
+        "ratings": 3.8,
+        "appurl": "/app/com.sec.android.app.music",
+        "icon": "/assets/images/apps/samsung-music/icon.png"
+      },
+      {
+        "title": "Spotify Music",
+        "ratings": 4.3,
+        "appurl": "/app/com.spotify.music",
+        "icon": "/assets/images/apps/spotify/icon.png"
+      },
+      {
+        "title": "JioSaavn - Music & Podcasts",
+        "ratings": 4.4,
+        "appurl": "/app/com.jio.media.jiobeats",
+        "icon": "/assets/images/apps/jio-saavn/icon.png"
+      },
+      {
+        "title": "StarMaker: Sing Karaoke Songs",
+        "ratings": 4.3,
+        "appurl": "/app/com.starmakerinteractive.starmaker",
+        "icon": "/assets/images/apps/starmaker/icon.png"
+      },
+      {
+        "title": "Music Player & MP3 - DDMusic",
+        "ratings": 4.6,
+        "appurl": "/app/musicplayer.playmusic.audioplayer",
+        "icon": "/assets/images/apps/musicplayer/icon.png"
+      },
+      {
+        "title": "Drum Pad Machine - beat maker",
+        "ratings": 4.3,
+        "appurl": "/app/com.agminstruments.drumpadmachine",
+        "icon": "/assets/images/apps/drum-pad-machine/icon.png"
+      },
+      {
+        "title": "Amazon Music: Songs & Podcasts",
+        "ratings": 4.7,
+        "appurl": "/app/com.amazon.mp3",
+        "icon": "/assets/images/apps/amazon-music/icon.png"
+      },
+      {
+        "title": "Apple Music",
+        "ratings": 4.5,
+        "appurl": "/app/com.apple.android.music",
+        "icon": "/assets/images/apps/apple-music/icon.png"
+      },
+      {
+        "title": "Audiomack: Music Downloader",
+        "ratings": 4.8,
+        "appurl": "/app/com.audiomack",
+        "icon": "/assets/images/apps/audiomack/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
