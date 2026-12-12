@@ -3592,6 +3592,396 @@ const appCategories = [
         "icon": "/assets/images/apps/audiomack/icon.png"
       },
       {
+        "title": "BandLab: Music Maker & Studio",
+        "ratings": 4.4,
+        "appurl": "/app/com.bandlab.bandlab",
+        "icon": "/assets/images/apps/bandlab/icon.png"
+      },
+      {
+        "title": "Perfect Piano",
+        "ratings": 4.2,
+        "appurl": "/app/com.gamestar.perfectpiano",
+        "icon": "/assets/images/apps/perfectpiano/icon.png"
+      },
+      {
+        "title": "Pocket FM: Audio Dramas",
+        "ratings": 4.3,
+        "appurl": "/app/com.radio.pocketfm",
+        "icon": "/assets/images/apps/pocketfm/icon.png"
+      },
+      {
+        "title": "Kuku FM: Audio Series",
+        "ratings": 4.3,
+        "appurl": "/app/com.vlv.aravali",
+        "icon": "/assets/images/apps/kukufm/icon.png"
+      },
+      {
+        "title": "iHeart: Music, Radio, Podcasts",
+        "ratings": 4.6,
+        "appurl": "/app/com.clearchannel.iheartradio.controller",
+        "icon": "/assets/images/apps/iheartradio/icon.png"
+      },
+      {
+        "title": "Groovepad - Music Maker",
+        "ratings": 4.6,
+        "appurl": "/app/com.easybrain.make.music",
+        "icon": "/assets/images/apps/groovepad/icon.png"
+      },
+      {
+        "title": "Suno - AI Music & Songs Maker",
+        "ratings": 4.8,
+        "appurl": "/app/com.suno.android",
+        "icon": "/assets/images/apps/suno-ai-music/icon.png"
+      },
+      {
+        "title": "TIDAL Music: HiFi sound",
+        "ratings": 4.6,
+        "appurl": "/app/com.aspiro.tidal",
+        "icon": "/assets/images/apps/tidal/icon.png"
+      },
+      {
+        "title": "Voice Recorder",
+        "ratings": 4.9,
+        "appurl": "/app/com.media.bestrecorder.audiorecorder",
+        "icon": "/assets/images/apps/voice-recorder/icon.png"
+      },
+      {
+        "title": "Volume Booster Speaker Booster",
+        "ratings": 4.7,
+        "appurl": "/app/com.music.sound.speaker.volume.booster.equalizer",
+        "icon": "/assets/images/apps/volume-booster-speaker-booster/icon.png"
+      },
+      {
+        "title": "DJ Music mixer - DJ Mix Studio",
+        "ratings": 4.6,
+        "appurl": "/app/dj.music.mixer.sound.effects",
+        "icon": "/assets/images/apps/dj-music-mixer/icon.png"
+      },
+      {
+        "title": "JBL Headphones",
+        "ratings": 4.6,
+        "appurl": "/app/jbl.stc.com",
+        "icon": "/assets/images/apps/jbl-headphones/icon.png"
+      },
+      {
+        "title": "Voice Changer - Voice Effects",
+        "ratings": 4.3,
+        "appurl": "/app/voicechanger.voiceeffects.soundeffects.voiceavatar",
+        "icon": "/assets/images/apps/voice-changer-voice-effects/icon.png"
+      },
+      {
+        "title": "iSyncr: iTunes to Android",
+        "ratings": 4.2,
+        "appurl": "/app/iTunes.Sync.Android",
+        "icon": "/assets/images/apps/iSyncr-iTunes-to-Android/icon.png"
+      },
+      {
+        "title": "Alarm Sounds & Ringtones",
+        "ratings": 4.3,
+        "appurl": "/app/com.bestringtonesapps.alarmsoundsandringtones",
+        "icon": "/assets/images/apps/alarm-sounds-ringtones/icon.png"
+      },
+      {
+        "title": "K-LOVE",
+        "ratings": 4.6,
+        "appurl": "/app/com.emf.klove",
+        "icon": "/assets/images/apps/klove/icon.png"
+      },
+      {
+        "title": "FL Studio Mobile",
+        "ratings": 4,
+        "appurl": "/app/com.imageline.FLM",
+        "icon": "/assets/images/apps/fl-studio-mobile/icon.png"
+      },
+      {
+        "title": "Stingray Music - 100s of DJs",
+        "ratings": 4.6,
+        "appurl": "/app/com.stingray.galaxie.android",
+        "icon": "/assets/images/apps/stingray-music/icon.png"
+      },
+      {
+        "title": "Voice Changer - Audio Effects",
+        "ratings": 4.1,
+        "appurl": "/app/com.voicechanger.audioeffect.editor.funnyvoice",
+        "icon": "/assets/images/apps/voice-changer-audio-effects/icon.png"
+      },
+      {
+        "title": "MP3 Melody Cutter",
+        "ratings": 3.8,
+        "appurl": "/app/net.diflib.mp3clip",
+        "icon": "/assets/images/apps/mp3-melody-cutter/icon.png"
+      },
+      {
+        "title": "CastFox - AI Podcast Agent",
+        "ratings": 4.2,
+        "appurl": "/app/com.echocastr.ai.podcast.player.chat.podcasts",
+        "icon": "/assets/images/apps/castfox/icon.png"
+      },
+      {
+        "title": "Stemz: AI Tool for Musicians",
+        "ratings": 4.5,
+        "appurl": "/app/com.mwm.stems",
+        "icon": "/assets/images/apps/stems/icon.png"
+      },
+      {
+        "title": "Plexamp",
+        "ratings": 4.5,
+        "appurl": "/app/tv.plex.labs.plexamp",
+        "icon": "/assets/images/apps/plexamp/icon.png"
+      },
+      {
+        "title": "DistroKid",
+        "ratings": 4.8,
+        "appurl": "/app/com.distrokid.dk",
+        "icon": "/assets/images/apps/distrokid/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Education",
+    "slug": "education",
+    "apps": [
+      {
+        "title": "Duolingo: Learn Languages",
+        "ratings": 4.8,
+        "appurl": "/app/com.duolingo",
+        "icon": "/assets/images/apps/duolingo/icon.png"
+      },
+      {
+        "title": "Brainly: AI Homework Helper",
+        "ratings": 4.5,
+        "appurl": "/app/co.brainly",
+        "icon": "/assets/images/apps/brainly/icon.png"
+      },
+      {
+        "title": "Gauth: AI Study Companion",
+        "ratings": 4.8,
+        "appurl": "/app/com.education.android.h.intelligence",
+        "icon": "/assets/images/apps/gauth/icon.png"
+      },
+      {
+        "title": "Photomath",
+        "ratings": 4.3,
+        "appurl": "/app/com.microblink.photomath",
+        "icon": "/assets/images/apps/photomath/icon.png"
+      },
+      {
+        "title": "PictureThis - Plant Identifier",
+        "ratings": 4.6,
+        "appurl": "/app/cn.danatech.xingseus",
+        "icon": "/assets/images/apps/picturethis/icon.png"
+      },
+      {
+        "title": "Babbel - Learn Languages",
+        "ratings": 4.6,
+        "appurl": "/app/com.babbel.mobile.android.en",
+        "icon": "/assets/images/apps/babbel-learn-languages/icon.png"
+      },
+      {
+        "title": "ClassDojo",
+        "ratings": 4.8,
+        "appurl": "/app/com.classdojo.android",
+        "icon": "/assets/images/apps/classdojo/icon.png"
+      },
+      {
+        "title": "Learn English, Spanish: Learna",
+        "ratings": 4.6,
+        "appurl": "/app/com.codeway.aitutor",
+        "icon": "/assets/images/apps/learn-english-spanish-learna/icon.png"
+      },
+      {
+        "title": "Minecraft Education",
+        "ratings": 4.1,
+        "appurl": "/app/com.mojang.minecraftedu",
+        "icon": "/assets/images/apps/minecraft-education/icon.png"
+      },
+      {
+        "title": "Quizlet: More than Flashcards",
+        "ratings": 4.7,
+        "appurl": "/app/com.quizlet.quizletandroid",
+        "icon": "/assets/images/apps/quizlet/icon.png"
+      },
+      {
+        "title": "Praktika – AI Language Tutor",
+        "ratings": 4.6,
+        "appurl": "/app/ai.praktika.android",
+        "icon": "/assets/images/apps/praktika/icon.png"
+      },
+      {
+        "title": "Star Tracker - Mobile Sky Map",
+        "ratings": 4.5,
+        "appurl": "/app/com.PYOPYO.StarTracker",
+        "icon": "/assets/images/apps/star-tracker/icon.png"
+      },
+      {
+        "title": "Epic: Kids' Books & Reading",
+        "ratings": 3.9,
+        "appurl": "/app/com.getepic.Epic",
+        "icon": "/assets/images/apps/epic-kids-books-reading/icon.png"
+      },
+      {
+        "title": "Headway - Daily Micro Learning",
+        "ratings": 4.4,
+        "appurl": "/app/com.headway.books",
+        "icon": "/assets/images/apps/headway-daily-micro-learning/icon.png"
+      },
+      {
+        "title": "Hotmart",
+        "ratings": 4.8,
+        "appurl": "/app/com.hotmart.sparkle",
+        "icon": "/assets/images/apps/hotmart/icon.png"
+      },
+      {
+        "title": "Canvas By Instructure",
+        "ratings": 4.5,
+        "appurl": "/app/com.instructure.candroid",
+        "icon": "/assets/images/apps/canvas-by-instructure/icon.png"
+      },
+      {
+        "title": "Miga Town",
+        "ratings": 3.3,
+        "appurl": "/app/com.miga.mytown",
+        "icon": "/assets/images/apps/miga-town/icon.png"
+      },
+      {
+        "title": "Stellarium - Star Map",
+        "ratings": 4.8,
+        "appurl": "/app/com.noctuasoftware.stellarium_free",
+        "icon": "/assets/images/apps/stellarium/icon.png"
+      },
+      {
+        "title": "Question.AI - Chatbot&Math AI",
+        "ratings": 4.6,
+        "appurl": "/app/com.qianfan.aihomework",
+        "icon": "/assets/images/apps/question-ai/icon.png"
+      },
+      {
+        "title": "Wayground",
+        "ratings": 4.7,
+        "appurl": "/app/com.quizizz_mobile",
+        "icon": "/assets/images/apps/wayground/icon.png"
+      },
+      {
+        "title": "Udemy - Online Courses",
+        "ratings": 4.4,
+        "appurl": "/app/com.udemy.android",
+        "icon": "/assets/images/apps/udemy/icon.png"
+      },
+      {
+        "title": "Elevate - Brain Training Games",
+        "ratings": 4.6,
+        "appurl": "/app/com.wonder",
+        "icon": "/assets/images/apps/elevate-brain-training-games/icon.png"
+      },
+      {
+        "title": "NASA",
+        "ratings": 4.4,
+        "appurl": "/app/gov.nasa",
+        "icon": "/assets/images/apps/nasa/icon.png"
+      },
+      {
+        "title": "Learn Ethical Hacking: HackerX",
+        "ratings": 4.8,
+        "appurl": "/app/hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity",
+        "icon": "/assets/images/apps/learn-ethical-hacking/icon.png"
+      },
+      {
+        "title": "Coursera: Grow your career",
+        "ratings": 4.3,
+        "appurl": "/app/org.coursera.android",
+        "icon": "/assets/images/apps/coursera/icon.png"
+      },
+      {
+        "title": "Khan Academy",
+        "ratings": 4.1,
+        "appurl": "/app/org.khanacademy.android",
+        "icon": "/assets/images/apps/khanacademy/icon.png"
+      },
+      {
+        "title": "ELSA - Learn English Speaking",
+        "ratings": 4.6,
+        "appurl": "/app/us.nobarriers.elsa",
+        "icon": "/assets/images/apps/elsa/icon.png"
+      },
+      {
+        "title": "IQ Masters - Brain Games",
+        "ratings": 4.2,
+        "appurl": "/app/com.codeway.brainapp",
+        "icon": "/assets/images/apps/iq-masters/icon.png"
+      },
+      {
+        "title": "ParentSquare",
+        "ratings": 4.2,
+        "appurl": "/app/com.parentsquare.psapp",
+        "icon": "/assets/images/apps/parentsquare/icon.png"
+      },
+      {
+        "title": "Speak: Language Learning",
+        "ratings": 4.8,
+        "appurl": "/app/com.selabs.speak",
+        "icon": "/assets/images/apps/speak-language-learning/icon.png"
+      },
+      {
+        "title": "Langla: AI Language Tutor",
+        "ratings": 4.5,
+        "appurl": "/app/aitutor.ailanguagelearn.ailearning",
+        "icon": "/assets/images/apps/langla-ai-language-tutor/icon.png"
+      },
+      {
+        "title": "Learn C Programming",
+        "ratings": 4.5,
+        "appurl": "/app/c.programming",
+        "icon": "/assets/images/apps/learn-c-programming/icon.png"
+      },
+      {
+        "title": "Blossom - Plant Identifier",
+        "ratings": 4.4,
+        "appurl": "/app/com.conceptivapps.blossom",
+        "icon": "/assets/images/apps/blossom/icon.png"
+      },
+      {
+        "title": "K53 South Africa",
+        "ratings": 4.3,
+        "appurl": "/app/com.nhlakaniphonkosi.k53southafricam",
+        "icon": "/assets/images/apps/k53/icon.png"
+      },
+      {
+        "title": "Pimsleur | Language Learning",
+        "ratings": 4.1,
+        "appurl": "/app/com.simonandschuster.pimsleur.unified.android",
+        "icon": "/assets/images/apps/pimsleur/icon.png"
+      },
+      {
+        "title": "phyphox",
+        "ratings": 4.7,
+        "appurl": "/app/de.rwth_aachen.phyphox",
+        "icon": "/assets/images/apps/phyphox/icon.png"
+      },
+      {
+        "title": "Finelo: Master Trading",
+        "ratings": 4.6,
+        "appurl": "/app/io.zimran.finelo",
+        "icon": "/assets/images/apps/finelo/icon.png"
+      },
+      {
+        "title": "Nerd AI - Tutor & Math Helper",
+        "ratings": 4.6,
+        "appurl": "/app/com.codeway.homework",
+        "icon": "/assets/images/apps/nerd-ai/icon.png"
+      },
+      {
+        "title": "Elyra: AI English Coach",
+        "ratings": 3.9,
+        "appurl": "/app/com.englishcoach.ai",
+        "icon": "/assets/images/apps/elyra/icon.png"
+      },
+      {
+        "title": "Clever: Brain Training Games",
+        "ratings": 4.3,
+        "appurl": "/app/com.idamusic.lines",
+        "icon": "/assets/images/apps/clever-brain-training-games/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",

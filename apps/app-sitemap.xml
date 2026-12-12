@@ -12,6 +12,7 @@
   <url><loc>https://domain.com/apps/photography</loc></url>
   <url><loc>https://domain.com/apps/video</loc></url>
   <url><loc>https://domain.com/apps/audio</loc></url>
+  <url><loc>https://domain.com/apps/education</loc></url>
   <url><loc>https://domain.com/app/com.ss.android.ugc.tiktok.pro</loc></url>
   <url><loc>https://domain.com/app/com.google.android.apps.youtube.kids</loc></url>
   <url><loc>https://domain.com/app/com.blink.drama.player</loc></url>
@@ -600,5 +601,69 @@
   <url><loc>https://domain.com/app/com.amazon.mp3</loc></url>
   <url><loc>https://domain.com/app/com.apple.android.music</loc></url>
   <url><loc>https://domain.com/app/com.audiomack</loc></url>
+  <url><loc>https://domain.com/app/com.bandlab.bandlab</loc></url>
+  <url><loc>https://domain.com/app/com.gamestar.perfectpiano</loc></url>
+  <url><loc>https://domain.com/app/com.radio.pocketfm</loc></url>
+  <url><loc>https://domain.com/app/com.vlv.aravali</loc></url>
+  <url><loc>https://domain.com/app/com.clearchannel.iheartradio.controller</loc></url>
+  <url><loc>https://domain.com/app/com.easybrain.make.music</loc></url>
+  <url><loc>https://domain.com/app/com.suno.android</loc></url>
+  <url><loc>https://domain.com/app/com.aspiro.tidal</loc></url>
+  <url><loc>https://domain.com/app/com.media.bestrecorder.audiorecorder</loc></url>
+  <url><loc>https://domain.com/app/com.music.sound.speaker.volume.booster.equalizer</loc></url>
+  <url><loc>https://domain.com/app/dj.music.mixer.sound.effects</loc></url>
+  <url><loc>https://domain.com/app/jbl.stc.com</loc></url>
+  <url><loc>https://domain.com/app/voicechanger.voiceeffects.soundeffects.voiceavatar</loc></url>
+  <url><loc>https://domain.com/app/iTunes.Sync.Android</loc></url>
+  <url><loc>https://domain.com/app/com.bestringtonesapps.alarmsoundsandringtones</loc></url>
+  <url><loc>https://domain.com/app/com.emf.klove</loc></url>
+  <url><loc>https://domain.com/app/com.imageline.FLM</loc></url>
+  <url><loc>https://domain.com/app/com.stingray.galaxie.android</loc></url>
+  <url><loc>https://domain.com/app/com.voicechanger.audioeffect.editor.funnyvoice</loc></url>
+  <url><loc>https://domain.com/app/net.diflib.mp3clip</loc></url>
+  <url><loc>https://domain.com/app/com.echocastr.ai.podcast.player.chat.podcasts</loc></url>
+  <url><loc>https://domain.com/app/com.mwm.stems</loc></url>
+  <url><loc>https://domain.com/app/tv.plex.labs.plexamp</loc></url>
+  <url><loc>https://domain.com/app/com.distrokid.dk</loc></url>
+  <url><loc>https://domain.com/app/com.duolingo</loc></url>
+  <url><loc>https://domain.com/app/co.brainly</loc></url>
+  <url><loc>https://domain.com/app/com.education.android.h.intelligence</loc></url>
+  <url><loc>https://domain.com/app/com.microblink.photomath</loc></url>
+  <url><loc>https://domain.com/app/cn.danatech.xingseus</loc></url>
+  <url><loc>https://domain.com/app/com.babbel.mobile.android.en</loc></url>
+  <url><loc>https://domain.com/app/com.classdojo.android</loc></url>
+  <url><loc>https://domain.com/app/com.codeway.aitutor</loc></url>
+  <url><loc>https://domain.com/app/com.mojang.minecraftedu</loc></url>
+  <url><loc>https://domain.com/app/com.quizlet.quizletandroid</loc></url>
+  <url><loc>https://domain.com/app/ai.praktika.android</loc></url>
+  <url><loc>https://domain.com/app/com.PYOPYO.StarTracker</loc></url>
+  <url><loc>https://domain.com/app/com.getepic.Epic</loc></url>
+  <url><loc>https://domain.com/app/com.headway.books</loc></url>
+  <url><loc>https://domain.com/app/com.hotmart.sparkle</loc></url>
+  <url><loc>https://domain.com/app/com.instructure.candroid</loc></url>
+  <url><loc>https://domain.com/app/com.miga.mytown</loc></url>
+  <url><loc>https://domain.com/app/com.noctuasoftware.stellarium_free</loc></url>
+  <url><loc>https://domain.com/app/com.qianfan.aihomework</loc></url>
+  <url><loc>https://domain.com/app/com.quizizz_mobile</loc></url>
+  <url><loc>https://domain.com/app/com.udemy.android</loc></url>
+  <url><loc>https://domain.com/app/com.wonder</loc></url>
+  <url><loc>https://domain.com/app/gov.nasa</loc></url>
+  <url><loc>https://domain.com/app/hacking.learnhacking.learn.hack.ethicalhacking.programming.coding.hackerx.cybersecurity</loc></url>
+  <url><loc>https://domain.com/app/org.coursera.android</loc></url>
+  <url><loc>https://domain.com/app/org.khanacademy.android</loc></url>
+  <url><loc>https://domain.com/app/us.nobarriers.elsa</loc></url>
+  <url><loc>https://domain.com/app/com.codeway.brainapp</loc></url>
+  <url><loc>https://domain.com/app/com.parentsquare.psapp</loc></url>
+  <url><loc>https://domain.com/app/com.selabs.speak</loc></url>
+  <url><loc>https://domain.com/app/aitutor.ailanguagelearn.ailearning</loc></url>
+  <url><loc>https://domain.com/app/c.programming</loc></url>
+  <url><loc>https://domain.com/app/com.conceptivapps.blossom</loc></url>
+  <url><loc>https://domain.com/app/com.nhlakaniphonkosi.k53southafricam</loc></url>
+  <url><loc>https://domain.com/app/com.simonandschuster.pimsleur.unified.android</loc></url>
+  <url><loc>https://domain.com/app/de.rwth_aachen.phyphox</loc></url>
+  <url><loc>https://domain.com/app/io.zimran.finelo</loc></url>
+  <url><loc>https://domain.com/app/com.codeway.homework</loc></url>
+  <url><loc>https://domain.com/app/com.englishcoach.ai</loc></url>
+  <url><loc>https://domain.com/app/com.idamusic.lines</loc></url>
   <url><loc>https://domain.com/app/test</loc></url>
 </urlset>
