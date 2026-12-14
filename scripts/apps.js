@@ -4240,6 +4240,30 @@ const appCategories = [
         "icon": "/assets/images/apps/eBay-motors/icon.png"
       },
       {
+        "title": "FIXD OBD2 Scanner",
+        "ratings": 4,
+        "appurl": "/app/com.fixdapp.two",
+        "icon": "/assets/images/apps/fixd-obd2-scanner/icon.png"
+      },
+      {
+        "title": "Shell: Fuel, Charge & More",
+        "ratings": 2.8,
+        "appurl": "/app/com.shell.sitibv.motorist.america",
+        "icon": "/assets/images/apps/shell-fuel-charge-more/icon.png"
+      },
+      {
+        "title": "Toyota",
+        "ratings": 4.7,
+        "appurl": "/app/com.toyota.oneapp",
+        "icon": "/assets/images/apps/toyota/icon.png"
+      },
+      {
+        "title": "TrueCar: Buy Used & New Cars",
+        "ratings": 3.4,
+        "appurl": "/app/com.truecar.mobile.android.consumer",
+        "icon": "/assets/images/apps/true-car/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
