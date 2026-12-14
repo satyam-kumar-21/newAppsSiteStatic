@@ -723,5 +723,9 @@
   <url><loc>https://domain.com/app/com.hyundaiusa.hyundai.digitalcarkey</loc></url>
   <url><loc>https://domain.com/app/com.nissan.mynissan</loc></url>
   <url><loc>https://domain.com/app/com.servicenow.public.clubcarwash.requestor</loc></url>
+  <url><loc>https://domain.com/app/com.linkedin.android</loc></url>
+  <url><loc>https://domain.com/app/com.microsoft.teams</loc></url>
+  <url><loc>https://domain.com/app/com.adobe.scan.android</loc></url>
+  <url><loc>https://domain.com/app/com.azure.authenticator</loc></url>
   <url><loc>https://domain.com/app/test</loc></url>
 </urlset>

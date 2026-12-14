@@ -4330,6 +4330,30 @@ const appCategories = [
     "slug": "business",
     "apps": [
       {
+        "title": "LinkedIn: Community & Network",
+        "ratings": 3.8,
+        "appurl": "/app/com.linkedin.android",
+        "icon": "/assets/images/apps/linkedin/icon.png"
+      },
+      {
+        "title": "Microsoft Teams",
+        "ratings": 4.7,
+        "appurl": "/app/com.microsoft.teams",
+        "icon": "/assets/images/apps/microsoft-teams/icon.png"
+      },
+      {
+        "title": "Adobe Scan: PDF Scanner App",
+        "ratings": 4.6,
+        "appurl": "/app/com.adobe.scan.android",
+        "icon": "/assets/images/apps/adobe-scan/icon.png"
+      },
+      {
+        "title": "Microsoft Authenticator",
+        "ratings": 4.6,
+        "appurl": "/app/com.azure.authenticator",
+        "icon": "/assets/images/apps/microsoft-authenticator/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
