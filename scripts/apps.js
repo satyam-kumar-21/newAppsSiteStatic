@@ -4264,6 +4264,72 @@ const appCategories = [
         "icon": "/assets/images/apps/true-car/icon.png"
       },
       {
+        "title": "Boat Trader",
+        "ratings": 4.6,
+        "appurl": "/app/com.boatsgroup.boattrader",
+        "icon": "/assets/images/apps/boat-trader/icon.png"
+      },
+      {
+        "title": "DMV Practice Test Pro 2026",
+        "ratings": 4.7,
+        "appurl": "/app/com.dmv.app",
+        "icon": "/assets/images/apps/dmv-practice-test-pro-2026/icon.png"
+      },
+      {
+        "title": "Gridwise: Gig Driver Assistant",
+        "ratings": 4.5,
+        "appurl": "/app/com.gridwise.app",
+        "icon": "/assets/images/apps/gridwise/icon.png"
+      },
+      {
+        "title": "RepairSolutions2",
+        "ratings": 4.7,
+        "appurl": "/app/com.innova.rs2",
+        "icon": "/assets/images/apps/repairsolutions2/icon.png"
+      },
+      {
+        "title": "KeyConnect Digital Car Key",
+        "ratings": 4.5,
+        "appurl": "/app/com.keyconnect.android",
+        "icon": "/assets/images/apps/keyconnect/icon.png"
+      },
+      {
+        "title": "Valvoline Instant Oil Change",
+        "ratings": 4.7,
+        "appurl": "/app/com.mobile.vioc",
+        "icon": "/assets/images/apps/vioc/icon.png"
+      },
+      {
+        "title": "CarShield",
+        "ratings": 4.4,
+        "appurl": "/app/com.carshield_mobile.app",
+        "icon": "/assets/images/apps/carshield/icon.png"
+      },
+      {
+        "title": "Hyundai Digital Key",
+        "ratings": 3.4,
+        "appurl": "/app/com.hyundaiusa.hyundai.digitalcarkey",
+        "icon": "/assets/images/apps/hyundai-digital-key/icon.png"
+      },
+      {
+        "title": "MyNISSAN®",
+        "ratings": 4.6,
+        "appurl": "/app/com.nissan.mynissan",
+        "icon": "/assets/images/apps/my-nissan/icon.png"
+      },
+      {
+        "title": "Club Car Wash",
+        "ratings": 4.8,
+        "appurl": "/app/com.servicenow.public.clubcarwash.requestor",
+        "icon": "/assets/images/apps/club-car-wash/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Business",
+    "slug": "business",
+    "apps": [
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",

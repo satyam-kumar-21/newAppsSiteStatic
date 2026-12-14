@@ -15,6 +15,7 @@
   <url><loc>https://domain.com/apps/education</loc></url>
   <url><loc>https://domain.com/apps/reference</loc></url>
   <url><loc>https://domain.com/apps/vehicles</loc></url>
+  <url><loc>https://domain.com/apps/business</loc></url>
   <url><loc>https://domain.com/app/com.ss.android.ugc.tiktok.pro</loc></url>
   <url><loc>https://domain.com/app/com.google.android.apps.youtube.kids</loc></url>
   <url><loc>https://domain.com/app/com.blink.drama.player</loc></url>
@@ -712,5 +713,15 @@
   <url><loc>https://domain.com/app/com.shell.sitibv.motorist.america</loc></url>
   <url><loc>https://domain.com/app/com.toyota.oneapp</loc></url>
   <url><loc>https://domain.com/app/com.truecar.mobile.android.consumer</loc></url>
+  <url><loc>https://domain.com/app/com.boatsgroup.boattrader</loc></url>
+  <url><loc>https://domain.com/app/com.dmv.app</loc></url>
+  <url><loc>https://domain.com/app/com.gridwise.app</loc></url>
+  <url><loc>https://domain.com/app/com.innova.rs2</loc></url>
+  <url><loc>https://domain.com/app/com.keyconnect.android</loc></url>
+  <url><loc>https://domain.com/app/com.mobile.vioc</loc></url>
+  <url><loc>https://domain.com/app/com.carshield_mobile.app</loc></url>
+  <url><loc>https://domain.com/app/com.hyundaiusa.hyundai.digitalcarkey</loc></url>
+  <url><loc>https://domain.com/app/com.nissan.mynissan</loc></url>
+  <url><loc>https://domain.com/app/com.servicenow.public.clubcarwash.requestor</loc></url>
   <url><loc>https://domain.com/app/test</loc></url>
 </urlset>
