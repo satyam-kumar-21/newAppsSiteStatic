@@ -13,6 +13,8 @@
   <url><loc>https://domain.com/apps/video</loc></url>
   <url><loc>https://domain.com/apps/audio</loc></url>
   <url><loc>https://domain.com/apps/education</loc></url>
+  <url><loc>https://domain.com/apps/reference</loc></url>
+  <url><loc>https://domain.com/apps/vehicles</loc></url>
   <url><loc>https://domain.com/app/com.ss.android.ugc.tiktok.pro</loc></url>
   <url><loc>https://domain.com/app/com.google.android.apps.youtube.kids</loc></url>
   <url><loc>https://domain.com/app/com.blink.drama.player</loc></url>
@@ -665,5 +667,46 @@
   <url><loc>https://domain.com/app/com.codeway.homework</loc></url>
   <url><loc>https://domain.com/app/com.englishcoach.ai</loc></url>
   <url><loc>https://domain.com/app/com.idamusic.lines</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.apps.books</loc></url>
+  <url><loc>https://domain.com/app/com.amazon.kindle</loc></url>
+  <url><loc>https://domain.com/app/com.audible.application</loc></url>
+  <url><loc>https://domain.com/app/com.offline.bible</loc></url>
+  <url><loc>https://domain.com/app/kjv.bible.kingjamesbible</loc></url>
+  <url><loc>https://domain.com/app/org.wikipedia</loc></url>
+  <url><loc>https://domain.com/app/air.com.myheritage.mobile</loc></url>
+  <url><loc>https://domain.com/app/bn.ereader</loc></url>
+  <url><loc>https://domain.com/app/com.basmo.BibleChat</loc></url>
+  <url><loc>https://domain.com/app/com.dictionary</loc></url>
+  <url><loc>https://domain.com/app/com.dreame.reader</loc></url>
+  <url><loc>https://domain.com/app/com.qidian.Int.reader</loc></url>
+  <url><loc>https://domain.com/app/com.quran.deeperquran.aiquran</loc></url>
+  <url><loc>https://domain.com/app/com.scribd.app.reader0</loc></url>
+  <url><loc>https://domain.com/app/org.jw.jwlibrary.mobile</loc></url>
+  <url><loc>https://domain.com/app/org.readera</loc></url>
+  <url><loc>https://domain.com/app/com.audiobooks.androidapp</loc></url>
+  <url><loc>https://domain.com/app/com.read.goodnovel</loc></url>
+  <url><loc>https://domain.com/app/com.deepl.mobiletranslator</loc></url>
+  <url><loc>https://domain.com/app/com.ebooksstudio.free.books</loc></url>
+  <url><loc>https://domain.com/app/com.hoopladigital.android</loc></url>
+  <url><loc>https://domain.com/app/com.jacobsmedia.relevantradio</loc></url>
+  <url><loc>https://domain.com/app/com.vitotechnology.sky.tonight.map.star.walk</loc></url>
+  <url><loc>https://domain.com/app/spanish.english.translator.appcompany</loc></url>
+  <url><loc>https://domain.com/app/com.janitor.ai</loc></url>
+  <url><loc>https://domain.com/app/com.joyreading.wehear</loc></url>
+  <url><loc>https://domain.com/app/com.novel.romance.free</loc></url>
+  <url><loc>https://domain.com/app/com.psacard.certverification</loc></url>
+  <url><loc>https://domain.com/app/com.app.android.qw.readink</loc></url>
+  <url><loc>https://domain.com/app/com.goodsuniteus.goods</loc></url>
+  <url><loc>https://domain.com/app/io.mapgenie.eldenringmap</loc></url>
+  <url><loc>https://domain.com/app/com.ascension.app</loc></url>
+  <url><loc>https://domain.com/app/com.google.android.projection.gearhead</loc></url>
+  <url><loc>https://domain.com/app/com.cars.android</loc></url>
+  <url><loc>https://domain.com/app/com.ovz.carscanner</loc></url>
+  <url><loc>https://domain.com/app/com.autozone.mobile</loc></url>
+  <url><loc>https://domain.com/app/com.carmax.carmax</loc></url>
+  <url><loc>https://domain.com/app/com.advanceauto.mobile.commerce.dist</loc></url>
+  <url><loc>https://domain.com/app/com.autolist.autolist</loc></url>
+  <url><loc>https://domain.com/app/com.carfax.consumer</loc></url>
+  <url><loc>https://domain.com/app/com.ebay.motorsapp</loc></url>
   <url><loc>https://domain.com/app/test</loc></url>
 </urlset>

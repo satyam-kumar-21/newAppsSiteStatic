@@ -3980,6 +3980,264 @@ const appCategories = [
         "ratings": 4.3,
         "appurl": "/app/com.idamusic.lines",
         "icon": "/assets/images/apps/clever-brain-training-games/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Reference",
+    "slug": "reference",
+    "apps": [
+      {
+        "title": "Google Play Books & Audiobooks",
+        "ratings": 4.7,
+        "appurl": "/app/com.google.android.apps.books",
+        "icon": "/assets/images/apps/google-play-books/icon.png"
+      },
+      {
+        "title": "Amazon Kindle: Reading App",
+        "ratings": 4.8,
+        "appurl": "/app/com.amazon.kindle",
+        "icon": "/assets/images/apps/amazon-kindle/icon.png"
+      },
+      {
+        "title": "Audible: Audiobooks & Podcasts",
+        "ratings": 4.6,
+        "appurl": "/app/com.audible.application",
+        "icon": "/assets/images/apps/audible/icon.png"
+      },
+      {
+        "title": "Bible Offline-KJV Holy Bible",
+        "ratings": 4.9,
+        "appurl": "/app/com.offline.bible",
+        "icon": "/assets/images/apps/bible-offline/icon.png"
+      },
+      {
+        "title": "King James Bible - Verse+Audio",
+        "ratings": 4.8,
+        "appurl": "/app/kjv.bible.kingjamesbible",
+        "icon": "/assets/images/apps/kjv-bible/icon.png"
+      },
+      {
+        "title": "Wikipedia",
+        "ratings": 4.4,
+        "appurl": "/app/org.wikipedia",
+        "icon": "/assets/images/apps/wikipedia/icon.png"
+      },
+      {
+        "title": "MyHeritage: Family Tree & DNA",
+        "ratings": 4.4,
+        "appurl": "/app/air.com.myheritage.mobile",
+        "icon": "/assets/images/apps/myheritage/icon.png"
+      },
+      {
+        "title": "Barnes & Noble NOOK",
+        "ratings": 4.4,
+        "appurl": "/app/bn.ereader",
+        "icon": "/assets/images/apps/barnes-noble-nook/icon.png"
+      },
+      {
+        "title": "Bible Chat - Holy Bible Study",
+        "ratings": 4.8,
+        "appurl": "/app/com.basmo.BibleChat",
+        "icon": "/assets/images/apps/bible-chat/icon.png"
+      },
+      {
+        "title": "Dictionary.com: English Words",
+        "ratings": 4,
+        "appurl": "/app/com.dictionary",
+        "icon": "/assets/images/apps/dictionary/icon.png"
+      },
+      {
+        "title": "Dreame-Read Romance Stories",
+        "ratings": 4.3,
+        "appurl": "/app/com.dreame.reader",
+        "icon": "/assets/images/apps/dreame-read-romance-stories/icon.png"
+      },
+      {
+        "title": "WebNovel",
+        "ratings": 4,
+        "appurl": "/app/com.qidian.Int.reader",
+        "icon": "/assets/images/apps/webnovel/icon.png"
+      },
+      {
+        "title": "Holy Quran - Deeper journey",
+        "ratings": 4.5,
+        "appurl": "/app/com.quran.deeperquran.aiquran",
+        "icon": "/assets/images/apps/holy-quran-deeper-journey/icon.png"
+      },
+      {
+        "title": "Everand: Audiobooks & Ebooks",
+        "ratings": 3.5,
+        "appurl": "/app/com.scribd.app.reader0",
+        "icon": "/assets/images/apps/everand/icon.png"
+      },
+      {
+        "title": "JW Library",
+        "ratings": 4.8,
+        "appurl": "/app/org.jw.jwlibrary.mobile",
+        "icon": "/assets/images/apps/jw-library/icon.png"
+      },
+      {
+        "title": "ReadEra – book reader pdf epub",
+        "ratings": 4.9,
+        "appurl": "/app/org.readera",
+        "icon": "/assets/images/apps/readera/icon.png"
+      },
+      {
+        "title": "Audiobooks.com: Books & More",
+        "ratings": 4.5,
+        "appurl": "/app/com.audiobooks.androidapp",
+        "icon": "/assets/images/apps/audiobooks/icon.png"
+      },
+      {
+        "title": "GoodNovel - Booktok, Stories",
+        "ratings": 4.5,
+        "appurl": "/app/com.read.goodnovel",
+        "icon": "/assets/images/apps/good-novel/icon.png"
+      },
+      {
+        "title": "DeepL Translate",
+        "ratings": 4.7,
+        "appurl": "/app/com.deepl.mobiletranslator",
+        "icon": "/assets/images/apps/deepl-translate/icon.png"
+      },
+      {
+        "title": "AmazingBooks Books Audiobooks",
+        "ratings": 4.5,
+        "appurl": "/app/com.ebooksstudio.free.books",
+        "icon": "/assets/images/apps/amazingbooks/icon.png"
+      },
+      {
+        "title": "Hoopla: Your Library, Anywhere",
+        "ratings": 4.6,
+        "appurl": "/app/com.hoopladigital.android",
+        "icon": "/assets/images/apps/hoopla/icon.png"
+      },
+      {
+        "title": "Relevant Radio Catholic Rosary",
+        "ratings": 4.9,
+        "appurl": "/app/com.jacobsmedia.relevantradio",
+        "icon": "/assets/images/apps/relevant-radio/icon.png"
+      },
+      {
+        "title": "Sky Tonight - Star Gazer Guide",
+        "ratings": 4.7,
+        "appurl": "/app/com.vitotechnology.sky.tonight.map.star.walk",
+        "icon": "/assets/images/apps/sky-tonight-star-gazer-guide/icon.png"
+      },
+      {
+        "title": "English to Spanish Translator",
+        "ratings": 4.1,
+        "appurl": "/app/spanish.english.translator.appcompany",
+        "icon": "/assets/images/apps/spanish-english-translator/icon.png"
+      },
+      {
+        "title": "Janitor: Interactive Stories",
+        "ratings": 4.5,
+        "appurl": "/app/com.janitor.ai",
+        "icon": "/assets/images/apps/janitor/icon.png"
+      },
+      {
+        "title": "Wehear - Audiobooks & Stories",
+        "ratings": 4.6,
+        "appurl": "/app/com.joyreading.wehear",
+        "icon": "/assets/images/apps/wehear-audiobooks/icon.png"
+      },
+      {
+        "title": "NovelNow-good romance stories",
+        "ratings": 4.8,
+        "appurl": "/app/com.novel.romance.free",
+        "icon": "/assets/images/apps/novelnow-good-romance-stories/icon.png"
+      },
+      {
+        "title": "PSA: Card Tracking & Grading",
+        "ratings": 4.8,
+        "appurl": "/app/com.psacard.certverification",
+        "icon": "/assets/images/apps/psa-card-tracking-grading/icon.png"
+      },
+      {
+        "title": "Readink – Stories & Books",
+        "ratings": 4.5,
+        "appurl": "/app/com.app.android.qw.readink",
+        "icon": "/assets/images/apps/readink/icon.png"
+      },
+      {
+        "title": "Goods Unite Us",
+        "ratings": 4.4,
+        "appurl": "/app/com.goodsuniteus.goods",
+        "icon": "/assets/images/apps/goodsuniteus/icon.png"
+      },
+      {
+        "title": "MapGenie: Elden Ring Map",
+        "ratings": 4.7,
+        "appurl": "/app/io.mapgenie.eldenringmap",
+        "icon": "/assets/images/apps/mapgenie/icon.png"
+      },
+      {
+        "title": "Ascension: Catholic Bible",
+        "ratings": 4.9,
+        "appurl": "/app/com.ascension.app",
+        "icon": "/assets/images/apps/ascension/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Vehicles",
+    "slug": "vehicles",
+    "apps": [
+      {
+        "title": "Android Auto",
+        "ratings": 4.1,
+        "appurl": "/app/com.google.android.projection.gearhead",
+        "icon": "/assets/images/apps/android-auto/icon.png"
+      },
+      {
+        "title": "Cars.com: Buy and sell cars",
+        "ratings": 4.7,
+        "appurl": "/app/com.cars.android",
+        "icon": "/assets/images/apps/cars-com/icon.png"
+      },
+      {
+        "title": "Car Scanner ELM OBD2",
+        "ratings": 4.7,
+        "appurl": "/app/com.ovz.carscanner",
+        "icon": "/assets/images/apps/carscanner/icon.png"
+      },
+      {
+        "title": "AutoZone Auto Parts & Repair",
+        "ratings": 4.7,
+        "appurl": "/app/com.autozone.mobile",
+        "icon": "/assets/images/apps/auto-zone/icon.png"
+      },
+      {
+        "title": "CarMax: Used Cars for Sale",
+        "ratings": 4.6,
+        "appurl": "/app/com.carmax.carmax",
+        "icon": "/assets/images/apps/carmax/icon.png"
+      },
+      {
+        "title": "Advance Auto Parts",
+        "ratings": 4.7,
+        "appurl": "/app/com.advanceauto.mobile.commerce.dist",
+        "icon": "/assets/images/apps/advance-auto/icon.png"
+      },
+      {
+        "title": "Autolist: Used Car Marketplace",
+        "ratings": 4.4,
+        "appurl": "/app/com.autolist.autolist",
+        "icon": "/assets/images/apps/autolist/icon.png"
+      },
+      {
+        "title": "CARFAX - New & Used Cars",
+        "ratings": 4.7,
+        "appurl": "/app/com.carfax.consumer",
+        "icon": "/assets/images/apps/carfax/icon.png"
+      },
+      {
+        "title": "eBay Motors: Parts, Cars, more",
+        "ratings": 4,
+        "appurl": "/app/com.ebay.motorsapp",
+        "icon": "/assets/images/apps/eBay-motors/icon.png"
       },
       {
         "title": "Test",
