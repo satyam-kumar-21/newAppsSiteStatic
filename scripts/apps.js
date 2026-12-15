@@ -4354,6 +4354,270 @@ const appCategories = [
         "icon": "/assets/images/apps/microsoft-authenticator/icon.png"
       },
       {
+        "title": "Indeed Job Search",
+        "ratings": 4.7,
+        "appurl": "/app/com.indeed.android.jobsearch",
+        "icon": "/assets/images/apps/indeed-job-search/icon.png"
+      },
+      {
+        "title": "Uber - Driver: Drive & Deliver",
+        "ratings": 4.6,
+        "appurl": "/app/com.ubercab.driver",
+        "icon": "/assets/images/apps/uber-driver/icon.png"
+      },
+      {
+        "title": "AnyDesk Remote Desktop",
+        "ratings": 2.8,
+        "appurl": "/app/com.anydesk.anydeskandroid",
+        "icon": "/assets/images/apps/anydesk/icon.png"
+      },
+      {
+        "title": "Duo Mobile",
+        "ratings": 4.1,
+        "appurl": "/app/com.duosecurity.duomobile",
+        "icon": "/assets/images/apps/duo-mobile/icon.png"
+      },
+      {
+        "title": "Google Chat",
+        "ratings": 4.4,
+        "appurl": "/app/com.google.android.apps.dynamite",
+        "icon": "/assets/images/apps/google-chat/icon.png"
+      },
+      {
+        "title": "Gocrypto: Crypto Trading",
+        "ratings": 4.5,
+        "appurl": "/app/academy.gocrypto.trading",
+        "icon": "/assets/images/apps/gocrypto/icon.png"
+      },
+      {
+        "title": "Logo Maker : Graphic Designer",
+        "ratings": 4.6,
+        "appurl": "/app/com.allinone.logomaker.app",
+        "icon": "/assets/images/apps/logomaker/icon.png"
+      },
+      {
+        "title": "Webex",
+        "ratings": 4.1,
+        "appurl": "/app/com.cisco.wx2.android",
+        "icon": "/assets/images/apps/webex/icon.png"
+      },
+      {
+        "title": "DoorDash - Driver",
+        "ratings": 4.5,
+        "appurl": "/app/com.doordash.driverapp",
+        "icon": "/assets/images/apps/doordash-driver/icon.png"
+      },
+      {
+        "title": "Fiverr - Freelance Services",
+        "ratings": 4.3,
+        "appurl": "/app/com.fiverr.fiverr",
+        "icon": "/assets/images/apps/fiverr/icon.png"
+      },
+      {
+        "title": "Glassdoor | Jobs & Careers",
+        "ratings": 4.7,
+        "appurl": "/app/com.glassdoor.app",
+        "icon": "/assets/images/apps/glassdoor/icon.png"
+      },
+      {
+        "title": "PayPal Business",
+        "ratings": 3.8,
+        "appurl": "/app/com.paypal.merchant.client",
+        "icon": "/assets/images/apps/paypal-business/icon.png"
+      },
+      {
+        "title": "UPS",
+        "ratings": 4.5,
+        "appurl": "/app/com.ups.mobile.android",
+        "icon": "/assets/images/apps/ups/icon.png"
+      },
+      {
+        "title": "Workday",
+        "ratings": 4.2,
+        "appurl": "/app/com.workday.workdroidapp",
+        "icon": "/assets/images/apps/workday/icon.png"
+      },
+      {
+        "title": "Job Search by ZipRecruiter",
+        "ratings": 4.9,
+        "appurl": "/app/com.ziprecruiter.android.release",
+        "icon": "/assets/images/apps/job-search-by-ziprecruiter/icon.png"
+      },
+      {
+        "title": "Amazon Flex",
+        "ratings": 4.6,
+        "appurl": "/app/com.amazon.flex.rabbit",
+        "icon": "/assets/images/apps/amazon-flex/icon.png"
+      },
+      {
+        "title": "Google Analytics",
+        "ratings": 4,
+        "appurl": "/app/com.google.android.apps.giant",
+        "icon": "/assets/images/apps/google-analytics/icon.png"
+      },
+      {
+        "title": "Shopify: Sell. Run a business.",
+        "ratings": 4.3,
+        "appurl": "/app/com.shopify.mobile",
+        "icon": "/assets/images/apps/shopify/icon.png"
+      },
+      {
+        "title": "UKG Pro",
+        "ratings": 4.1,
+        "appurl": "/app/com.ukg.oneapp",
+        "icon": "/assets/images/apps/ukg-pro/icon.png"
+      },
+      {
+        "title": "Duke Energy",
+        "ratings": 3,
+        "appurl": "/app/com.dukeenergy.customerapp.release",
+        "icon": "/assets/images/apps/duke-energy/icon.png"
+      },
+      {
+        "title": "JobGet: Search and Apply Fast",
+        "ratings": 4.4,
+        "appurl": "/app/com.jobget",
+        "icon": "/assets/images/apps/jobget/icon.png"
+      },
+      {
+        "title": "Handshake: Jobs & AI work",
+        "ratings": 4.5,
+        "appurl": "/app/com.joinhandshake.student",
+        "icon": "/assets/images/apps/handshake/icon.png"
+      },
+      {
+        "title": "Microsoft Azure",
+        "ratings": 4.4,
+        "appurl": "/app/com.microsoft.azure",
+        "icon": "/assets/images/apps/microsoft-azure/icon.png"
+      },
+      {
+        "title": "Salesforce Authenticator",
+        "ratings": 4.3,
+        "appurl": "/app/com.salesforce.authenticator",
+        "icon": "/assets/images/apps/salesforce-authenticator/icon.png"
+      },
+      {
+        "title": "Salesforce",
+        "ratings": 3.4,
+        "appurl": "/app/com.salesforce.chatter",
+        "icon": "/assets/images/apps/salesforce/icon.png"
+      },
+      {
+        "title": "Shiftsmart - Find Work",
+        "ratings": 3.9,
+        "appurl": "/app/com.shiftsmart.workerapp",
+        "icon": "/assets/images/apps/shiftsmart/icon.png"
+      },
+      {
+        "title": "Staples - Deals & Shopping",
+        "ratings": 3.4,
+        "appurl": "/app/com.staplesconnect.app.twa",
+        "icon": "/assets/images/apps/staples/icon.png"
+      },
+      {
+        "title": "Uber Eats Order Manager",
+        "ratings": 4.8,
+        "appurl": "/app/com.uber.restaurants",
+        "icon": "/assets/images/apps/uber-eats-order-manager/icon.png"
+      },
+      {
+        "title": "MyWalmart",
+        "ratings": 4.4,
+        "appurl": "/app/com.walmart.squiggly",
+        "icon": "/assets/images/apps/my-walmart/icon.png"
+      },
+      {
+        "title": "Whova - Event & Conference App",
+        "ratings": 4.9,
+        "appurl": "/app/com.whova.event",
+        "icon": "/assets/images/apps/whova/icon.png"
+      },
+      {
+        "title": "Invoice Maker - Invoice Fly",
+        "ratings": 4.7,
+        "appurl": "/app/io.labhouse.invoicesapp",
+        "icon": "/assets/images/apps/invoice-maker/icon.png"
+      },
+      {
+        "title": "PDF Reader",
+        "ratings": 3.6,
+        "appurl": "/app/reader.pdfreader.com",
+        "icon": "/assets/images/apps/pdf-reader/icon.png"
+      },
+      {
+        "title": "Zoom Workplace for Chromebook",
+        "ratings": 3.8,
+        "appurl": "/app/us.zoom.pwa.twa",
+        "icon": "/assets/images/apps/zoom/icon.png"
+      },
+      {
+        "title": "Boat Browser: Web & Tools",
+        "ratings": 3.7,
+        "appurl": "/app/com.boatip.browser",
+        "icon": "/assets/images/apps/boat-browser/icon.png"
+      },
+      {
+        "title": "Instawork: Be your own boss",
+        "ratings": 4.5,
+        "appurl": "/app/com.instaworkmobile",
+        "icon": "/assets/images/apps/instawork/icon.png"
+      },
+      {
+        "title": "Permission Guard",
+        "ratings": 4.6,
+        "appurl": "/app/com.protect.permission.appmanage.guard",
+        "icon": "/assets/images/apps/permission-guard/icon.png"
+      },
+      {
+        "title": "Informed Delivery® Mobile",
+        "ratings": 4.8,
+        "appurl": "/app/com.usps.id45833",
+        "icon": "/assets/images/apps/informed-delivery/icon.png"
+      },
+      {
+        "title": "My Verizon For Business",
+        "ratings": 4.7,
+        "appurl": "/app/com.vzbusiness",
+        "icon": "/assets/images/apps/vzbusiness/icon.png"
+      },
+      {
+        "title": "GoDaddy Commerce: Payments POS",
+        "ratings": 3.4,
+        "appurl": "/app/com.godaddy.gx.go",
+        "icon": "/assets/images/apps/godaddy/icon.png"
+      },
+      {
+        "title": "Time4Care",
+        "ratings": 4.6,
+        "appurl": "/app/com.paragyte.publicpartnerships",
+        "icon": "/assets/images/apps/time-4-care/icon.png"
+      },
+      {
+        "title": "ShiftMed - Nursing Jobs App",
+        "ratings": 3.1,
+        "appurl": "/app/com.shiftmed.caregiverapp",
+        "icon": "/assets/images/apps/shiftmed/icon.png"
+      },
+      {
+        "title": "StaffDNA – Healthcare Careers",
+        "ratings": 3.8,
+        "appurl": "/app/com.staffdna.prod",
+        "icon": "/assets/images/apps/staffdna/icon.png"
+      },
+      {
+        "title": "MyBenefits",
+        "ratings": 3.6,
+        "appurl": "/app/com.stalwart.mybenefits",
+        "icon": "/assets/images/apps/mybenefits/icon.png"
+      },
+      {
+        "title": "Workcloud Shift",
+        "ratings": 1.6,
+        "appurl": "/app/com.zebra.workcloud.shift",
+        "icon": "/assets/images/apps/workcloud-shift/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
