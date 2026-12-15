@@ -4616,6 +4616,108 @@ const appCategories = [
         "ratings": 1.6,
         "appurl": "/app/com.zebra.workcloud.shift",
         "icon": "/assets/images/apps/workcloud-shift/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Health",
+    "slug": "health",
+    "apps": [
+      {
+        "title": "Samsung Health",
+        "ratings": 3.1,
+        "appurl": "/app/com.sec.android.app.shealth",
+        "icon": "/assets/images/apps/samsung-health/icon.png"
+      },
+      {
+        "title": "Google Health (Fitbit)",
+        "ratings": 3.6,
+        "appurl": "/app/com.fitbit.FitbitMobile",
+        "icon": "/assets/images/apps/fitbit/icon.png"
+      },
+      {
+        "title": "Google Fit: Activity Tracking",
+        "ratings": 3.5,
+        "appurl": "/app/com.google.android.apps.fitness",
+        "icon": "/assets/images/apps/google-fit/icon.png"
+      },
+      {
+        "title": "MyFitnessPal: Calorie Counter",
+        "ratings": 4.4,
+        "appurl": "/app/com.myfitnesspal.android",
+        "icon": "/assets/images/apps/myfitnesspal/icon.png"
+      },
+      {
+        "title": "Period Calendar Period Tracker",
+        "ratings": 4.9,
+        "appurl": "/app/com.popularapp.periodcalendar",
+        "icon": "/assets/images/apps/periodcalendar/icon.png"
+      },
+      {
+        "title": "Home Workout - No Equipment",
+        "ratings": 4.9,
+        "appurl": "/app/homeworkout.homeworkouts.noequipment",
+        "icon": "/assets/images/apps/homeworkout/icon.png"
+      },
+      {
+        "title": "Lose Weight - Weight Loss App",
+        "ratings": 4.9,
+        "appurl": "/app/loseweight.weightloss.workout.fitness",
+        "icon": "/assets/images/apps/loseweight/icon.png"
+      },
+      {
+        "title": "Six Pack in 30 Days",
+        "ratings": 4.9,
+        "appurl": "/app/sixpack.sixpackabs.absworkout",
+        "icon": "/assets/images/apps/sixpack/icon.png"
+      },
+      {
+        "title": "Blood Pressure Tracker",
+        "ratings": 4.6,
+        "appurl": "/app/bloodpressure.bloodpressureapp.bloodpressuretracker",
+        "icon": "/assets/images/apps/bloodpressure/icon.png"
+      },
+      {
+        "title": "Calm - Sleep, Meditate, Relax",
+        "ratings": 4.5,
+        "appurl": "/app/com.calm.android",
+        "icon": "/assets/images/apps/calm/icon.png"
+      },
+      {
+        "title": "Sweatcoin・Walking Step Counter",
+        "ratings": 4.5,
+        "appurl": "/app/in.sweatco.app",
+        "icon": "/assets/images/apps/sweatcoin/icon.png"
+      },
+      {
+        "title": "Height Increase Workout",
+        "ratings": 4.9,
+        "appurl": "/app/increaseheightworkout.heightincreaseexercise.tallerexercise",
+        "icon": "/assets/images/apps/increaseheightworkout/icon.png"
+      },
+      {
+        "title": "Lose Belly Fat - Abs Workout",
+        "ratings": 4.8,
+        "appurl": "/app/losebellyfat.flatstomach.absworkout.fatburning",
+        "icon": "/assets/images/apps/losebellyfat/icon.png"
+      },
+      {
+        "title": "Lose Weight App for Women",
+        "ratings": 4.9,
+        "appurl": "/app/loseweightapp.loseweightappforwomen.womenworkoutathome",
+        "icon": "/assets/images/apps/loseweightapp/icon.png"
+      },
+      {
+        "title": "Replika: My AI Friend",
+        "ratings": 4.2,
+        "appurl": "/app/ai.replika.app",
+        "icon": "/assets/images/apps/replika/icon.png"
+      },
+      {
+        "title": "Feelsy I ASMR Slime Games",
+        "ratings": 4.1,
+        "appurl": "/app/app.feelsy",
+        "icon": "/assets/images/apps/feelsy/icon.png"
       },
       {
         "title": "Test",
