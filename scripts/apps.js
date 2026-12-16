@@ -4720,6 +4720,294 @@ const appCategories = [
         "icon": "/assets/images/apps/feelsy/icon.png"
       },
       {
+        "title": "Fasting - Intermittent Fasting",
+        "ratings": 4.8,
+        "appurl": "/app/bodyfast.zero.fastingtracker.weightloss",
+        "icon": "/assets/images/apps/fasting-intermittent/icon.png"
+      },
+      {
+        "title": "Face Editor, Retouch - FixPlus",
+        "ratings": 4.7,
+        "appurl": "/app/breastenlarger.bodyeditor.photoeditor",
+        "icon": "/assets/images/apps/face-editor/icon.png"
+      },
+      {
+        "title": "Relive: Run, Ride, Hike & more",
+        "ratings": 4.4,
+        "appurl": "/app/cc.relive.reliveapp",
+        "icon": "/assets/images/apps/relive/icon.png"
+      },
+      {
+        "title": "BMI Calculator",
+        "ratings": 4.6,
+        "appurl": "/app/com.appovo.bmicalculator",
+        "icon": "/assets/images/apps/bmicalculator/icon.png"
+      },
+      {
+        "title": "Health Tracker: BP Monitor App",
+        "ratings": 4.3,
+        "appurl": "/app/com.bloodpressure.health.healthtracker",
+        "icon": "/assets/images/apps/healthtracker/icon.png"
+      },
+      {
+        "title": "Daily Yoga ®: Yoga for Fitness",
+        "ratings": 4.1,
+        "appurl": "/app/com.dailyyoga.inc",
+        "icon": "/assets/images/apps/dailyyoga/icon.png"
+      },
+      {
+        "title": "Finch: Self-Care Pet",
+        "ratings": 4.9,
+        "appurl": "/app/com.finch.finch",
+        "icon": "/assets/images/apps/finch/icon.png"
+      },
+      {
+        "title": "Calorie Counter by Lose It!",
+        "ratings": 4.6,
+        "appurl": "/app/com.fitnow.loseit",
+        "icon": "/assets/images/apps/calorie-counter/icon.png"
+      },
+      {
+        "title": "Garmin Connect™",
+        "ratings": 4.4,
+        "appurl": "/app/com.garmin.android.apps.connectmobile",
+        "icon": "/assets/images/apps/garmin-connect/icon.png"
+      },
+      {
+        "title": "BetterMe Well-Being Coach",
+        "ratings": 4.5,
+        "appurl": "/app/com.gen.workoutme",
+        "icon": "/assets/images/apps/betterme/icon.png"
+      },
+      {
+        "title": "Geocaching®",
+        "ratings": 4.6,
+        "appurl": "/app/com.groundspeak.geocaching.intro",
+        "icon": "/assets/images/apps/geocaching/icon.png"
+      },
+      {
+        "title": "Planet Fitness",
+        "ratings": 4.5,
+        "appurl": "/app/com.planetfitness",
+        "icon": "/assets/images/apps/planet-fitness/icon.png"
+      },
+      {
+        "title": "WalkFit: Steps & Walking App",
+        "ratings": 4.7,
+        "appurl": "/app/com.walkfit.weightloss.steptracker.pedometer",
+        "icon": "/assets/images/apps/walkfit/icon.png"
+      },
+      {
+        "title": "Weight Watchers Program",
+        "ratings": 4.3,
+        "appurl": "/app/com.weightwatchers.mobile",
+        "icon": "/assets/images/apps/weightwatchers/icon.png"
+      },
+      {
+        "title": "Noom: Weight Loss & GLP-1 Care",
+        "ratings": 4.1,
+        "appurl": "/app/com.wsl.noom",
+        "icon": "/assets/images/apps/noom/icon.png"
+      },
+      {
+        "title": "GloryFit",
+        "ratings": 3.5,
+        "appurl": "/app/com.yc.gloryfit",
+        "icon": "/assets/images/apps/gloryfit/icon.png"
+      },
+      {
+        "title": "Me+ Lifestyle Routine",
+        "ratings": 4.7,
+        "appurl": "/app/daily.planner.routine.habits",
+        "icon": "/assets/images/apps/me-plus-lifestyle-routine/icon.png"
+      },
+      {
+        "title": "Impulse - Brain Training Games",
+        "ratings": 4.5,
+        "appurl": "/app/gen.tech.impulse.android",
+        "icon": "/assets/images/apps/impulse/icon.png"
+      },
+      {
+        "title": "Yuka - Food & Cosmetic Scanner",
+        "ratings": 4.7,
+        "appurl": "/app/io.yuka.android",
+        "icon": "/assets/images/apps/yuka/icon.png"
+      },
+      {
+        "title": "Muscle Booster Workout Planner",
+        "ratings": 4.4,
+        "appurl": "/app/musclebooster.workout.home.gym.abs.loseweight",
+        "icon": "/assets/images/apps/muscle-booster/icon.png"
+      },
+      {
+        "title": "Home Fitness Coach: FitCoach",
+        "ratings": 4.3,
+        "appurl": "/app/net.workout.lose.weight.fitness.fit.coach",
+        "icon": "/assets/images/apps/home-fitness-coach/icon.png"
+      },
+      {
+        "title": "Running App - GPS Run Tracker",
+        "ratings": 4.8,
+        "appurl": "/app/running.tracker.gps.map",
+        "icon": "/assets/images/apps/running-tracker-gps-map/icon.png"
+      },
+      {
+        "title": "healow",
+        "ratings": 4.6,
+        "appurl": "/app/com.ecw.healow",
+        "icon": "/assets/images/apps/healow/icon.png"
+      },
+      {
+        "title": "Mindbody: Fitness & Wellness",
+        "ratings": 4.9,
+        "appurl": "/app/com.mindbodyonline.connect",
+        "icon": "/assets/images/apps/mindbody/icon.png"
+      },
+      {
+        "title": "SnoreLab : Record Your Snoring",
+        "ratings": 4.3,
+        "appurl": "/app/com.snorelab.app",
+        "icon": "/assets/images/apps/snorelab/icon.png"
+      },
+      {
+        "title": "JustFit - Lazy Workout",
+        "ratings": 4.6,
+        "appurl": "/app/fitness.home.workout.weight.loss",
+        "icon": "/assets/images/apps/justfit/icon.png"
+      },
+      {
+        "title": "ShutEye®: Sleep Tracker",
+        "ratings": 4.4,
+        "appurl": "/app/health.sleep.sounds.tracker.alarm.calm",
+        "icon": "/assets/images/apps/shuteye/icon.png"
+      },
+      {
+        "title": "Heart Rate Monitor - Pulse App",
+        "ratings": 4.6,
+        "appurl": "/app/heartratemonitor.heartrate.pulse.pulseapp",
+        "icon": "/assets/images/apps/heart-rate-monitor/icon.png"
+      },
+      {
+        "title": "Aura: Meditation & Sleep, CBT",
+        "ratings": 4.5,
+        "appurl": "/app/com.aurahealth",
+        "icon": "/assets/images/apps/aura-meditation/icon.png"
+      },
+      {
+        "title": "STEPN",
+        "ratings": 4,
+        "appurl": "/app/com.bcy.fsapp",
+        "icon": "/assets/images/apps/stepn/icon.png"
+      },
+      {
+        "title": "Centr: Personal Fitness App",
+        "ratings": 4.4,
+        "appurl": "/app/com.centr.app",
+        "icon": "/assets/images/apps/centr/icon.png"
+      },
+      {
+        "title": "myCigna",
+        "ratings": 4.2,
+        "appurl": "/app/com.cigna.mobile.mycigna",
+        "icon": "/assets/images/apps/mycigna/icon.png"
+      },
+      {
+        "title": "Paired: Couples & Relationship",
+        "ratings": 4.6,
+        "appurl": "/app/com.getpaired.app",
+        "icon": "/assets/images/apps/paired-couples-relationship/icon.png"
+      },
+      {
+        "title": "MyHumana",
+        "ratings": 4.6,
+        "appurl": "/app/com.humana.myhumana",
+        "icon": "/assets/images/apps/myhumana/icon.png"
+      },
+      {
+        "title": "Crunch Fitness",
+        "ratings": 4.6,
+        "appurl": "/app/com.ideawork.icrunch",
+        "icon": "/assets/images/apps/crunch-fitness/icon.png"
+      },
+      {
+        "title": "Pray.com: Bible & Daily Prayer",
+        "ratings": 4.7,
+        "appurl": "/app/com.prayapp.client",
+        "icon": "/assets/images/apps/pray-com/icon.png"
+      },
+      {
+        "title": "Cal AI - Food Calorie Tracker",
+        "ratings": 4.5,
+        "appurl": "/app/com.viraldevelopment.calai",
+        "icon": "/assets/images/apps/cal-ai/icon.png"
+      },
+      {
+        "title": "Zero - Intermittent Fasting",
+        "ratings": 3.7,
+        "appurl": "/app/com.zerofasting.zero",
+        "icon": "/assets/images/apps/zero-intermittent-fasting/icon.png"
+      },
+      {
+        "title": "CashWalk - Daily pedometer app",
+        "ratings": 4.2,
+        "appurl": "/app/com.cashwalklabs.cashwalk",
+        "icon": "/assets/images/apps/cashwalk/icon.png"
+      },
+      {
+        "title": "EPA's AIRNow",
+        "ratings": 3.5,
+        "appurl": "/app/com.saic.airnow",
+        "icon": "/assets/images/apps/airnow/icon.png"
+      },
+      {
+        "title": "Bend: Stretching & Flexibility",
+        "ratings": 4.7,
+        "appurl": "/app/com.bowerydigital.bend",
+        "icon": "/assets/images/apps/bend/icon.png"
+      },
+      {
+        "title": "White Noise",
+        "ratings": 4.5,
+        "appurl": "/app/com.tmsoft.whitenoise.full",
+        "icon": "/assets/images/apps/whitenoise/icon.png"
+      },
+      {
+        "title": "Health View",
+        "ratings": 3.6,
+        "appurl": "/app/com.welltastic.healthtrack.pressure",
+        "icon": "/assets/images/apps/health-view/icon.png"
+      },
+      {
+        "title": "Boxbollen",
+        "ratings": 4.3,
+        "appurl": "/app/se.boxbollen.flutterapp.production",
+        "icon": "/assets/images/apps/boxbollen/icon.png"
+      },
+      {
+        "title": "Ambetter Health",
+        "ratings": 4.8,
+        "appurl": "/app/com.centene.dxe.ambetter",
+        "icon": "/assets/images/apps/ambetter/icon.png"
+      },
+      {
+        "title": "Fig: Food Scanner & Guide",
+        "ratings": 4.6,
+        "appurl": "/app/com.fig",
+        "icon": "/assets/images/apps/fig-food-scanner/icon.png"
+      },
+      {
+        "title": "B.A.A. Racing App",
+        "ratings": 4.9,
+        "appurl": "/app/me.rtrt.app.baara",
+        "icon": "/assets/images/apps/baa-racing-app/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Maps",
+    "slug": "maps",
+    "apps": [
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
