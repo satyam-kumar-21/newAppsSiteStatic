@@ -5008,6 +5008,30 @@ const appCategories = [
     "slug": "maps",
     "apps": [
       {
+        "title": "Uber: Rides, eats, hotels",
+        "ratings": 4.7,
+        "appurl": "/app/com.ubercab",
+        "icon": "/assets/images/apps/uber/icon.png"
+      },
+      {
+        "title": "Waze Navigation & Live Traffic",
+        "ratings": 4.4,
+        "appurl": "/app/com.waze",
+        "icon": "/assets/images/apps/waze-navigation/icon.png"
+      },
+      {
+        "title": "Rapido: Bike-Taxi, Auto & Cabs",
+        "ratings": 4.8,
+        "appurl": "/app/com.rapido.passenger",
+        "icon": "/assets/images/apps/rapido/icon.png"
+      },
+      {
+        "title": "99: Rides, Food, Pay",
+        "ratings": 4.1,
+        "appurl": "/app/com.taxis99",
+        "icon": "/assets/images/apps/99-rides/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
