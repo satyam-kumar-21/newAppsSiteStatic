@@ -5032,6 +5032,168 @@ const appCategories = [
         "icon": "/assets/images/apps/99-rides/icon.png"
       },
       {
+        "title": "Moovit: Your Transit Tracker",
+        "ratings": 3.8,
+        "appurl": "/app/com.tranzmate",
+        "icon": "/assets/images/apps/moovit/icon.png"
+      },
+      {
+        "title": "inDrive. Rides with fair fares",
+        "ratings": 4.8,
+        "appurl": "/app/sinet.startup.inDriver",
+        "icon": "/assets/images/apps/indrive/icon.png"
+      },
+      {
+        "title": "DiDi Rider: Affordable rides",
+        "ratings": 4.5,
+        "appurl": "/app/com.didiglobal.passenger",
+        "icon": "/assets/images/apps/didi-rider/icon.png"
+      },
+      {
+        "title": "GPS, Maps, Driving Directions",
+        "ratings": 4,
+        "appurl": "/app/com.maps.voice.navigation.traffic.gps.location.route.driving.directions",
+        "icon": "/assets/images/apps/gps-map-driving-directions/icon.png"
+      },
+      {
+        "title": "Yango: taxi, food, delivery",
+        "ratings": 4.8,
+        "appurl": "/app/com.yandex.yango",
+        "icon": "/assets/images/apps/yango/icon.png"
+      },
+      {
+        "title": "Bolt: Request a Ride",
+        "ratings": 4.8,
+        "appurl": "/app/ee.mtakso.client",
+        "icon": "/assets/images/apps/bolt-request-a-ride/icon.png"
+      },
+      {
+        "title": "Lyft",
+        "ratings": 4.9,
+        "appurl": "/app/me.lyft.android",
+        "icon": "/assets/images/apps/lyft/icon.png"
+      },
+      {
+        "title": "Live Satellite View GPS Map",
+        "ratings": 3.6,
+        "appurl": "/app/com.appscourt.livestreetview.gps.maps.travelnavigation.apps",
+        "icon": "/assets/images/apps/live-satellite-view-gps-map/icon.png"
+      },
+      {
+        "title": "HERE WeGo: Maps & Navigation",
+        "ratings": 3.3,
+        "appurl": "/app/com.here.app.maps",
+        "icon": "/assets/images/apps/here-wego/icon.png"
+      },
+      {
+        "title": "MapQuest: Get Directions",
+        "ratings": 4.2,
+        "appurl": "/app/com.mapquest.android.ace",
+        "icon": "/assets/images/apps/mapquest/icon.png"
+      },
+      {
+        "title": "Transit - Subway & Bus Times",
+        "ratings": 4.6,
+        "appurl": "/app/com.thetransitapp.droid",
+        "icon": "/assets/images/apps/transit/icon.png"
+      },
+      {
+        "title": "GPS Speedometer - Odometer App",
+        "ratings": 3.9,
+        "appurl": "/app/gps.speedometer.digihud.odometer",
+        "icon": "/assets/images/apps/gps-speedometer/icon.png"
+      },
+      {
+        "title": "Police Detector - Speed Radar",
+        "ratings": 4.4,
+        "appurl": "/app/tat.example.ildar.seer",
+        "icon": "/assets/images/apps/police-detector/icon.png"
+      },
+      {
+        "title": "Radar GO-X: HUD, GPS, Maps",
+        "ratings": 4.1,
+        "appurl": "/app/com.goxradar.hudnavigationapp21",
+        "icon": "/assets/images/apps/radar-go-x/icon.png"
+      },
+      {
+        "title": "Phone Locator: Family Location",
+        "ratings": 3.9,
+        "appurl": "/app/com.locationshare.family.phone",
+        "icon": "/assets/images/apps/phone-locator/icon.png"
+      },
+      {
+        "title": "Navionics® Boating",
+        "ratings": 2.9,
+        "appurl": "/app/it.navionics.singleAppMarineLakesHD",
+        "icon": "/assets/images/apps/navionics/icon.png"
+      },
+      {
+        "title": "Avenza Maps: Offline Mapping",
+        "ratings": 4.4,
+        "appurl": "/app/com.Avenza",
+        "icon": "/assets/images/apps/avenza-maps/icon.png"
+      },
+      {
+        "title": "Phone Tracker By Number in US",
+        "ratings": 4.4,
+        "appurl": "/app/com.antonio.family.locator.phone.tracker",
+        "icon": "/assets/images/apps/phone-tracker-by-number/icon.png"
+      },
+      {
+        "title": "Street View Map and Navigation",
+        "ratings": 3.2,
+        "appurl": "/app/com.gps.maps.navigation.webcam.translator",
+        "icon": "/assets/images/apps/street-view-map-and-navigation/icon.png"
+      },
+      {
+        "title": "Live Earth Map & GPS Tracker",
+        "ratings": 3.6,
+        "appurl": "/app/com.live.earth3d.gps.satellite.map",
+        "icon": "/assets/images/apps/live-earth-map-gps/icon.png"
+      },
+      {
+        "title": "Tube Map - London Underground",
+        "ratings": 4.4,
+        "appurl": "/app/com.mxdata.tube.Market",
+        "icon": "/assets/images/apps/tube-map-london-underground/icon.png"
+      },
+      {
+        "title": "NJ TRANSIT Mobile App",
+        "ratings": 2.6,
+        "appurl": "/app/com.njtransit.njtapp",
+        "icon": "/assets/images/apps/njtransit-njtapp/icon.png"
+      },
+      {
+        "title": "ParkWhiz -- Parking App",
+        "ratings": 4.1,
+        "appurl": "/app/com.parkwhiz.driverApp",
+        "icon": "/assets/images/apps/parkwhiz-driverapp/icon.png"
+      },
+      {
+        "title": "Passport Parking",
+        "ratings": 2.2,
+        "appurl": "/app/com.passportparking.mobile",
+        "icon": "/assets/images/apps/passportparking-mobile/icon.png"
+      },
+      {
+        "title": "ParkChicago®",
+        "ratings": 4.6,
+        "appurl": "/app/com.passportparking.mobile.parkchicago",
+        "icon": "/assets/images/apps/parkchicago/icon.png"
+      },
+      {
+        "title": "GPS Emulator",
+        "ratings": 4.8,
+        "appurl": "/app/com.rosteam.gpsemulator",
+        "icon": "/assets/images/apps/gpsemulator/icon.png"
+      },
+      {
+        "title": "SpotHero - Find Parking",
+        "ratings": 4.2,
+        "appurl": "/app/com.spothero.spothero",
+        "icon": "/assets/images/apps/spothero/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
