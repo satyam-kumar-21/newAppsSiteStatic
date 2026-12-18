@@ -5194,6 +5194,258 @@ const appCategories = [
         "icon": "/assets/images/apps/spothero/icon.png"
       },
       {
+        "title": "Spoke Route Planner",
+        "ratings": 4.5,
+        "appurl": "/app/com.underwood.route_optimiser",
+        "icon": "/assets/images/apps/spoke-route-planner/icon.png"
+      },
+      {
+        "title": "Waymo",
+        "ratings": 4.9,
+        "appurl": "/app/com.waymo.carapp",
+        "icon": "/assets/images/apps/waymo/icon.png"
+      },
+      {
+        "title": "Exxon Mobil Rewards+",
+        "ratings": 3.6,
+        "appurl": "/app/com.webmarketing.exxonmpl",
+        "icon": "/assets/images/apps/exxon-mobil-rewards/icon.png"
+      },
+      {
+        "title": "Police Radar - Camera Detector",
+        "ratings": 4.3,
+        "appurl": "/app/police.speed.gps.antiradar",
+        "icon": "/assets/images/apps/police-speed-gps-antiradar/icon.png"
+      },
+      {
+        "title": "New York Subway MTA Map NYC",
+        "ratings": 4.3,
+        "appurl": "/app/uk.co.mxdata.newyorksub",
+        "icon": "/assets/images/apps/new-york-subway-mta-map-nyc/icon.png"
+      },
+      {
+        "title": "ChargePoint",
+        "ratings": 3.7,
+        "appurl": "/app/com.coulombtech",
+        "icon": "/assets/images/apps/chargepoint/icon.png"
+      },
+      {
+        "title": "GPS Voice Map & Route Finder",
+        "ratings": 4.5,
+        "appurl": "/app/com.gps.voice.navigation.maps.live.gps.navigation",
+        "icon": "/assets/images/apps/gps-voice-map/icon.png"
+      },
+      {
+        "title": "MacroPoint for Truckers",
+        "ratings": 4.6,
+        "appurl": "/app/com.macropoint.application",
+        "icon": "/assets/images/apps/macropoint/icon.png"
+      },
+      {
+        "title": "Radar Map, Radar Detector, HUD",
+        "ratings": 3.8,
+        "appurl": "/app/com.negroni.android.radar.maps.app",
+        "icon": "/assets/images/apps/radar-map-radar-detector-hud/icon.png"
+      },
+      {
+        "title": "Hammer: Truck GPS & Maps",
+        "ratings": 4.7,
+        "appurl": "/app/com.truckersreport.hammer",
+        "icon": "/assets/images/apps/hammer-truck-gps-maps/icon.png"
+      },
+      {
+        "title": "onX Offroad: Trail Maps & GPS",
+        "ratings": 4.8,
+        "appurl": "/app/onxmaps.offroad",
+        "icon": "/assets/images/apps/on-oxford/icon.png"
+      },
+      {
+        "title": "Mudflap",
+        "ratings": 4.5,
+        "appurl": "/app/com.mudflap.mudflap",
+        "icon": "/assets/images/apps/mudflap/icon.png"
+      },
+      {
+        "title": "My Location - Where Am I",
+        "ratings": 4.6,
+        "appurl": "/app/com.whereami.mylocation",
+        "icon": "/assets/images/apps/my-location/icon.png"
+      },
+      {
+        "title": "QuickMap",
+        "ratings": 3.4,
+        "appurl": "/app/gov.caltrans.quickmap",
+        "icon": "/assets/images/apps/quick-map/icon.png"
+      },
+      {
+        "title": "Tesla Robotaxi",
+        "ratings": 4.8,
+        "appurl": "/app/com.tesla.riders",
+        "icon": "/assets/images/apps/tesla-robotaxi/icon.png"
+      },
+      {
+        "title": "Argo - Boat Navigation GPS",
+        "ratings": 4.3,
+        "appurl": "/app/com.argonav",
+        "icon": "/assets/images/apps/argo-boat-navigation/icon.png"
+      },
+      {
+        "title": "Area Code",
+        "ratings": 3.7,
+        "appurl": "/app/io.areacode.android",
+        "icon": "/assets/images/apps/area-code/icon.png"
+      }
+    ]
+  },
+  {
+    "name": "Housing",
+    "slug": "housing",
+    "apps": [
+      {
+        "title": "Universal TV Remote Control",
+        "ratings": 3.9,
+        "appurl": "/app/codematics.universal.tv.remote.control",
+        "icon": "/assets/images/apps/universal-tv-remote-control/icon.png"
+      },
+      {
+        "title": "Planner 5D: AI Home Design",
+        "ratings": 4.5,
+        "appurl": "/app/com.planner5d.planner5d",
+        "icon": "/assets/images/apps/planner-5d/icon.png"
+      },
+      {
+        "title": "Zillow: Homes for Sale & Rent",
+        "ratings": 4.8,
+        "appurl": "/app/com.zillow.android.zillowmap",
+        "icon": "/assets/images/apps/zillow/icon.png"
+      },
+      {
+        "title": "Houzz - Home Design & Remodel",
+        "ratings": 4.6,
+        "appurl": "/app/com.houzz.app",
+        "icon": "/assets/images/apps/houzz-home-design-remodel/icon.png"
+      },
+      {
+        "title": "Home Planner AI: Room Interior",
+        "ratings": 4,
+        "appurl": "/app/com.icandesignapp.all",
+        "icon": "/assets/images/apps/home-planner-ai-room-interior/icon.png"
+      },
+      {
+        "title": "AlfredCamera Home Security app",
+        "ratings": 4.7,
+        "appurl": "/app/com.ivuu",
+        "icon": "/assets/images/apps/alfred-camera-home-security/icon.png"
+      },
+      {
+        "title": "Realtor.com Real Estate & Rent",
+        "ratings": 4.7,
+        "appurl": "/app/com.move.realtor",
+        "icon": "/assets/images/apps/realtor/icon.png"
+      },
+      {
+        "title": "Redfin: Buy, Sell & Rent Homes",
+        "ratings": 4.7,
+        "appurl": "/app/com.redfin.android",
+        "icon": "/assets/images/apps/redfin/icon.png"
+      },
+      {
+        "title": "Trulia: Homes For Sale & Rent",
+        "ratings": 4.7,
+        "appurl": "/app/com.trulia.android",
+        "icon": "/assets/images/apps/trulia/icon.png"
+      },
+      {
+        "title": "TV Cast: Chromecast Smart View",
+        "ratings": 4.4,
+        "appurl": "/app/com.tv.cast.screen.mirroring.remote.control",
+        "icon": "/assets/images/apps/tv-cast/icon.png"
+      },
+      {
+        "title": "Home Security Camera WardenCam",
+        "ratings": 4.1,
+        "appurl": "/app/com.warden.cam",
+        "icon": "/assets/images/apps/warden-cam/icon.png"
+      },
+      {
+        "title": "Angi: Find local service pros",
+        "ratings": 4.2,
+        "appurl": "/app/com.servicemagic.consumer",
+        "icon": "/assets/images/apps/angi-find-local-home-services/icon.png"
+      },
+      {
+        "title": "Trulia Rent Apartments & Homes",
+        "ratings": 4.7,
+        "appurl": "/app/com.trulia.android.rentals",
+        "icon": "/assets/images/apps/trulia-rent-apartments-homes/icon.png"
+      },
+      {
+        "title": "Sweepy: Home Cleaning Schedule",
+        "ratings": 4.5,
+        "appurl": "/app/app.sweepy.sweepy",
+        "icon": "/assets/images/apps/sweepy/icon.png"
+      },
+      {
+        "title": "Codematics:Remote for smart TV",
+        "ratings": 4.4,
+        "appurl": "/app/codematics.roku.smart.rokutvremote.tvremote",
+        "icon": "/assets/images/apps/codematics/icon.png"
+      },
+      {
+        "title": "ecobee",
+        "ratings": 4.3,
+        "appurl": "/app/com.ecobee.athenamobile",
+        "icon": "/assets/images/apps/ecobee/icon.png"
+      },
+      {
+        "title": "HotPads Rent Apartments",
+        "ratings": 4.6,
+        "appurl": "/app/com.hotpads.mobile",
+        "icon": "/assets/images/apps/hotpads-rent-apartments/icon.png"
+      },
+      {
+        "title": "Rent. Apartments & Homes",
+        "ratings": 4.7,
+        "appurl": "/app/com.rent",
+        "icon": "/assets/images/apps/rent-apartments-homes/icon.png"
+      },
+      {
+        "title": "Roku Smart Home",
+        "ratings": 4.4,
+        "appurl": "/app/com.roku.rokuhome",
+        "icon": "/assets/images/apps/roku-smart-home/icon.png"
+      },
+      {
+        "title": "Vivint",
+        "ratings": 4.3,
+        "appurl": "/app/com.vivint.vivintsky",
+        "icon": "/assets/images/apps/vivint/icon.png"
+      },
+      {
+        "title": "Zumper - Apartment Finder",
+        "ratings": 4.7,
+        "appurl": "/app/com.zumper.rentals",
+        "icon": "/assets/images/apps/zumper-apartment-finder/icon.png"
+      },
+      {
+        "title": "TV Remote for Vizio Smart TV",
+        "ratings": 3.1,
+        "appurl": "/app/codematics.vizio.remote.control.smartcast",
+        "icon": "/assets/images/apps/tv-remote-for-vizio-smart-tv/icon.png"
+      },
+      {
+        "title": "Opendoor: Homes for Sale",
+        "ratings": 4.5,
+        "appurl": "/app/com.opendoor.buyerapp",
+        "icon": "/assets/images/apps/opendoor/icon.png"
+      },
+      {
+        "title": "HomeSearchNOW",
+        "ratings": 3.8,
+        "appurl": "/app/com.boomtownroi.android.consumer",
+        "icon": "/assets/images/apps/homesearchnow/icon.png"
+      },
+      {
         "title": "Test",
         "ratings": 4.2,
         "appurl": "/app/test",
